@@ -378,7 +378,7 @@ img.addEventListener('touchend',function(e){if(sx===null)return;var dx=e.changed
 <p>Därefter visar jag fler exempel på vad du kan göra med AI. Vi avslutar med att jag bygger en AI-lösning live, steg för steg, så att du ser hur det går till innan du börjar själv. Följ med i guiden under fliken <a href="#bygg" data-go="bygg">Bygg din AI-lösning</a>.</p></article>
 
 <article class="card"><p class="typ">Punkt 1 · workshop <span>40 min</span></p><h3>Bygg en första version</h3>
-<p>Välj ett av de fyra alternativen i byggguiden: jobba med projekt (som exempel A i hemuppgiften), jobba i en mapp på datorn, bygg en egen lösning eller jobba med schemalagda uppgifter (som exempel B). Har du inte byggt något förut börjar du med projekt. Ladda upp ditt material och skriv dina instruktioner utifrån mallen i guiden. Jag går runt och hjälper till.</p>
+<p>Välj ett av de fyra alternativen i byggguiden: jobba med projekt (som exempel A i hemuppgiften), jobba i en mapp på datorn, bygg en egen app eller jobba med schemalagda uppgifter (som exempel B). Har du inte byggt något förut börjar du med projekt. Ladda upp ditt material och skriv dina instruktioner utifrån mallen i guiden. Jag går runt och hjälper till.</p>
 <div class="note"><strong>Kan du inte använda eget material?</strong> Det finns tre vägar. 1) Be AI ta fram fiktiva exempel som liknar dina riktiga dokument och bygg med dem. 2) Bygg en assistent som inte behöver dokument alls, t ex ett bollplank som utmanar dina idéer eller intervjuar dig om ett projekt (som övning 8 och 11). 3) Bygg Fyrljus kommunikationsassistent med <a href="#ovning" data-go="ovning">övningsmaterialet</a> (övning 7).</div>
 <div class="q"><small>Exempel på vad andra bygger</small>Ansökningsassistent, kommunikationsassistent, omvärldsbevakare, produktionsassistent, kunskapsbank för organisationen eller stöd för publikanalys.</div></article>
 
@@ -424,7 +424,7 @@ img.addEventListener('touchend',function(e){if(sx===null)return;var dx=e.changed
 <div class="alttabs" role="group" aria-label="Välj alternativ" id="altSeg">
 <button data-alt="1" aria-pressed="true"><span>Alt 1</span>Jobba med projekt</button>
 <button data-alt="2" aria-pressed="false"><span>Alt 2</span>Jobba i en mapp på datorn</button>
-<button data-alt="3" aria-pressed="false"><span>Alt 3</span>Bygg en egen lösning</button>
+<button data-alt="3" aria-pressed="false"><span>Alt 3</span>Bygg en egen app</button>
 <button data-alt="4" aria-pressed="false"><span>Alt 4</span>Jobba med schemalagda uppgifter</button>
 </div>
 <div class="altinfo" data-altinfo="1">
@@ -436,7 +436,7 @@ img.addEventListener('touchend',function(e){if(sx===null)return;var dx=e.changed
 <div class="altex"><p class="typ">Exempel</p><h4>Slutrapporten</h4><p>En producent har en mapp per produktion med ansökan, budget och publiksiffror, och låter AI skriva slutrapporten direkt därifrån. Testa med <a href="#ovning" data-go="ovning">övningsmaterialet</a>: lägg alla Fyrljus-filer i en mapp och skriv: "Läs mappen och skriv ett utkast till slutrapport till Kulturfonden Syd för turnén med Ljuset vi delar. Följ fondens krav på slutrapport. Spara den som en Word-fil i mappen." Fler idéer: sammanställa underlag inför ett styrelsemöte, sortera och döpa om bildfiler, göra en översikt över allt som finns i ett projekt.</p></div>
 </div>
 <div class="altinfo" data-altinfo="3" hidden>
-<p class="altwhen"><strong>Passar bäst när</strong> flera behöver hitta i samma information, eller när du letar i samma kalkylark eller mappar gång på gång. AI bygger en liten sida eller app av ditt material, och du ändrar den genom att chatta.</p>
+<p class="altwhen"><strong>Passar bäst när</strong> flera behöver hitta i samma information, eller när du letar i samma kalkylark eller mappar gång på gång. AI bygger en liten app av ditt material, t ex en översikt, en checklista eller ett formulär, och du ändrar den genom att chatta.</p>
 <div class="altex"><p class="typ">Exempel</p><h4>Turnéöversikten</h4><p>Kollektivet Fyrljus har alla föreställningar från höstens turné i ett kalkylark. AI bygger en sida där teamet filtrerar på ort och veckodag och ser hur fullt det var på varje föreställning. Testa med <em>publikdata_turne_2026.csv</em> i <a href="#ovning" data-go="ovning">övningsmaterialet</a>. Fler idéer: en sökbar översikt över bidrag och deadlines, en checklista inför premiär som hela teamet bockar av, ett formulär för att samla in uppgifter från konstnärer.</p>
 <div class="prompt"><span class="lab">Prompt att utgå från</span><button class="copy">Kopiera</button><span class="ptxt">Bygg en interaktiv sida utifrån publikdata_turne_2026.csv med vår turné hösten 2026.
 
@@ -505,21 +505,21 @@ Mejlmall:
 <div class="step"><span class="no">04</span><div><p class="t">Testa och förbättra</p><p class="d"><strong>Minimikrav:</strong> testa med ett vanligt fall och ett fall där en viktig uppgift saknas. Frågar AI efter det som saknas, eller fyller den i själv?</p></div></div>
 </div>
 <div class="steps" data-alt="3" data-panel="claude" hidden>
-<div class="step"><span class="no">01</span><div><p class="t">Slå på rätt inställning</p><p class="d">Gå till Inställningar och sedan Funktioner (Capabilities). Slå på kodkörning och filskapande (Code execution and file creation). Utan den kan Claude inte bygga sidor.</p></div></div>
-<div class="step"><span class="no">02</span><div><p class="t">Utgå från ditt material</p><p class="d">Öppna ditt projekt, eller starta en ny chatt och ladda upp kalkylarket.</p></div></div>
+<div class="step"><span class="no">01</span><div><p class="t">Utgå från ditt material</p><p class="d">Har du redan en mapp eller ett projekt med materialet utgår du därifrån. I datorappen väljer du mappen via + i chattrutan. Annars startar du en ny chatt och laddar upp filen, eller kopplar en källa som Google Drive eller OneDrive.</p></div></div>
+<div class="step"><span class="no">02</span><div><p class="t">Kolla en inställning</p><p class="d">Gå till Inställningar och sedan Funktioner (Capabilities). Kodkörning och filskapande (Code execution and file creation) behöver vara påslaget för att Claude ska kunna bygga appar.</p></div></div>
 <div class="step"><span class="no">03</span><div><p class="t">Beskriv sidan</p><p class="d">Klistra in prompten ovan och anpassa den. Sidan visas bredvid chatten.</p></div></div>
 <div class="step"><span class="no">04</span><div><p class="t">Justera genom att chatta</p><p class="d">Skriv t ex "lägg till en sökruta" eller "gör texten större". Kontrollera några uppgifter mot originalet så att inget har blivit fel.</p></div></div>
-<div class="step"><span class="no">05</span><div><p class="t">Dela</p><p class="d">Klicka på Dela (Share). Ändras underlaget ber du Claude bygga om sidan.</p></div></div>
+<div class="step"><span class="no">05</span><div><p class="t">Dela</p><p class="d">Klicka på Dela (Share). Hämtar appen data från en kopplad källa ser varje besökare sin egen data, och den som saknar behörighet får ett felmeddelande. Ändras underlaget ber du Claude bygga om appen.</p></div></div>
 </div>
 <div class="steps" data-alt="3" data-panel="chatgpt" hidden>
-<div class="step"><span class="no">01</span><div><p class="t">Utgå från ditt material</p><p class="d">Öppna ditt projekt, eller starta en ny chatt och ladda upp kalkylarket.</p></div></div>
+<div class="step"><span class="no">01</span><div><p class="t">Utgå från ditt material</p><p class="d">Starta en ny chatt och ladda upp filen. Har du redan ett projekt med materialet kan du utgå därifrån.</p></div></div>
 <div class="step"><span class="no">02</span><div><p class="t">Beskriv sidan</p><p class="d">Börja prompten med "Använd canvas" och klistra sedan in prompten ovan. Canvas finns på webben och i datorappen.</p></div></div>
 <div class="step"><span class="no">03</span><div><p class="t">Förhandsgranska</p><p class="d">Sidan visas i canvas till höger. Där kan du se och klicka i den direkt.</p></div></div>
 <div class="step"><span class="no">04</span><div><p class="t">Justera genom att chatta</p><p class="d">Skriv t ex "lägg till en sökruta". Kontrollera några uppgifter mot originalet så att inget har blivit fel.</p></div></div>
 <div class="step"><span class="no">05</span><div><p class="t">Dela</p><p class="d">Dela sidan via verktygsfältet i canvas.</p></div></div>
 </div>
 <div class="steps" data-alt="3" data-panel="copilot" hidden>
-<div class="step"><span class="no">01</span><div><p class="t">Utgå från ditt material</p><p class="d">Öppna Copilot Chat med ditt jobbkonto och ladda upp kalkylarket, eller hänvisa till filen i OneDrive.</p></div></div>
+<div class="step"><span class="no">01</span><div><p class="t">Utgå från ditt material</p><p class="d">Öppna Copilot Chat med ditt jobbkonto och ladda upp filen, eller hänvisa till den i OneDrive eller SharePoint. Har du redan ett projekt i Copilot kan du utgå därifrån.</p></div></div>
 <div class="step"><span class="no">02</span><div><p class="t">Beskriv sidan</p><p class="d">Klistra in prompten ovan och be om en interaktiv översikt.</p></div></div>
 <div class="step"><span class="no">03</span><div><p class="t">Öppna i Pages</p><p class="d">Klicka på pennikonen under svaret för att öppna det i Pages. Där kan sidan visas och köras. Pages fungerar med jobbkonto, även utan Copilot-licens.</p></div></div>
 <div class="step"><span class="no">04</span><div><p class="t">Justera och dela</p><p class="d">Fortsätt chatta för att ändra sidan och dela den med kollegor. Kontrollera några uppgifter mot originalet.</p></div></div>
@@ -541,6 +541,7 @@ Mejlmall:
 <div class="step"><span class="no">03</span><div><p class="t">Gör det automatiskt</p><p class="d">Under svaret väljer du Fler alternativ (…) och sedan Schemalägg. Funktionen håller på att byta namn till Schemalagda uppgifter. Välj t ex varje måndag. Kräver en Microsoft 365 Copilot-licens.</p></div></div>
 </div>
 
+<div data-altshow="1 2">
 <h2><span class="badge nl"></span>Mall: Instruera din AI-assistent</h2>
 <p class="lede">Fyll i utifrån din egen verksamhet och det du vill ha hjälp med, och klistra sedan in texten i projektets instruktioner, precis som i exemplet nedan. En assistent behöver inte vara något som man delegerar en hel arbetsuppgift till. Den kan lika gärna vara något man bygger för att bli bättre på sitt eget jobb.</p>
 <div class="prompt"><span class="lab">Mall</span><button class="copy">Kopiera</button><span class="ptxt">Om mig och min verksamhet:
@@ -563,6 +564,8 @@ Det här får assistenten inte göra:
 
 Var tydlig med vad som kommer från mitt material och vad som är dina egna förslag eller antaganden. Hänvisa till källan när det är viktigt. Säg till om information saknas eller är motstridig. Fråga hellre än att gissa.</span></div>
 
+</div>
+<div data-altshow="1">
 <h2 id="ex-ansokan"><span class="badge nl"></span>Exempel: Ansökningsassistenten</h2>
 <p class="lede">Det här exemplet bygger vi live på tillfälle 2. Testa gärna själv med det fiktiva <a href="#ovning" data-go="ovning">övningsmaterialet</a>. Så här gör du, i tre steg.</p>
 <h3 class="exstep"><span>1</span>Klistra in i projektets instruktioner, inte i chatten</h3>
@@ -583,6 +586,8 @@ Skriv i vår ton, så som den låter i de tidigare ansökningarna. Hitta aldrig 
 <div class="prompt"><span class="lab">Första meddelandet i chatten</span><button class="copy">Kopiera</button><span class="ptxt">Nytt projekt: Havet minns. Anteckningarna från planeringsmötet finns i projektet. Vi söker från Kulturfonden Syd. Skriv ett första utkast.</span></div>
 <div class="note"><strong>Jobbar du i en mapp på datorn?</strong> Byt "i projektet" mot "i mappen" och spara instruktionen som <em>instruktioner.md</em> i mappen.</div>
 
+</div>
+<div data-altshow="1 2">
 <h2><span class="badge nl"></span>Frågor att testa</h2>
 <p class="lede">Börja enkelt och bygg vidare. Byt ut detaljerna mot din egen verksamhet.</p>
 <details open><summary>Ansökningar och rapportering</summary><div class="body"><ul class="qs">
@@ -615,6 +620,8 @@ Skriv i vår ton, så som den låter i de tidigare ansökningarna. Hitta aldrig 
 <li>"Vad i det här utkastet kan uppfattas som generiskt eller AI-skrivet? Föreslå hur det blir mer personligt."<button>Kopiera</button></li>
 <li>"Granska mina instruktioner. Finns det något otydligt, eller något känsligt som inte borde vara med?"<button>Kopiera</button></li>
 </ul></div></details>
+
+</div>
 
 <div class="warnbox"><strong>Ditt material, dina rättigheter.</strong> Ladda aldrig upp känsliga personuppgifter (personnummer, löner, hälsouppgifter) eller material du inte har rätt att dela, t ex andras manus, musik eller bilder. Följ din organisations riktlinjer. Att stryka namn räcker inte alltid för att anonymisera, så använd hellre fiktiva exempel. Kolla också verktygets inställningar för om ditt material får användas för att träna modellen: i ChatGPT under Data controls, i Claude under Privacy.</div>
 </section>
@@ -909,7 +916,8 @@ f.addEventListener('load',function(){fit();setTimeout(fit,300)});window.addEvent
   function render(){seg.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.tool===curT)});
     alts.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.alt===curA)});
     document.querySelectorAll('[data-panel]').forEach(function(p){p.hidden=!(p.dataset.panel===curT&&(!p.dataset.alt||p.dataset.alt===curA))});
-    document.querySelectorAll('[data-altinfo]').forEach(function(p){p.hidden=p.dataset.altinfo!==curA})}
+    document.querySelectorAll('[data-altinfo]').forEach(function(p){p.hidden=p.dataset.altinfo!==curA});
+    document.querySelectorAll('[data-altshow]').forEach(function(p){p.hidden=p.dataset.altshow.split(' ').indexOf(curA)<0})}
   function tool(t){curT=t;store.set('me-tool',t);render()}
   function alt(a){curA=a;store.set('me-alt',a);render()}
   seg.forEach(function(b){b.addEventListener('click',function(){tool(b.dataset.tool)})});
