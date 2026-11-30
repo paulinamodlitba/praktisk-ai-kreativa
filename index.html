@@ -182,10 +182,17 @@ footer b{color:var(--ink2)}
 .a-upp{background:var(--tvbg);color:var(--tv)}.a-kop{background:var(--nlbg);color:var(--nl)}.a-ner{background:var(--warmbg);color:var(--warm)}
 .sx .sxblir{margin-top:12px;font-size:13.5px;border-top:1px solid var(--line);padding-top:10px}
 @media(max-width:720px){.sxgrid{grid-template-columns:1fr}}
-.flodehead{max-width:none;margin:18px 0 6px;padding-top:14px;border-top:1px dashed var(--axis);font-size:13.5px;color:var(--ink2)}
-.flodehead span{font-weight:700;color:var(--nl)}
 .quick{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0 4px}.quick .cta{margin-top:0}
 .minicta{display:inline-block;margin-left:8px;font-size:12.5px;font-weight:600;padding:3px 9px;border-radius:8px;background:var(--ink);color:var(--bg);text-decoration:none;white-space:nowrap}
+.alttabs{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:6px 0 16px}
+.alttabs button{font:inherit;text-align:left;font-size:14px;font-weight:600;line-height:1.3;border:1px solid var(--line);background:var(--surf);color:var(--ink);padding:10px 12px;border-radius:10px;cursor:pointer}
+.alttabs button span{display:block;font-size:11.5px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--ink2);margin-bottom:3px}
+.alttabs button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.alttabs button[aria-pressed=true] span{color:var(--bg);opacity:.75}
+@media(max-width:700px){.alttabs{grid-template-columns:1fr 1fr}}
+.altex .typ{font-size:11.5px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--ink2);margin:0}
+.altinfo{margin-bottom:16px}.altwhen{margin:0 0 10px}
+.altex{border:1px solid var(--line);border-radius:12px;padding:14px 16px;background:var(--surf)}.altex h4{margin:2px 0 6px;font-size:16px}.altex p{margin:0 0 8px}.altex .prompt{margin-top:10px}
 </style>
 </head>
 <body>
@@ -337,12 +344,12 @@ img.addEventListener('touchend',function(e){if(sx===null)return;var dx=e.changed
 
 
 <article class="card mel"><p class="typ">Exempel till hemuppgiften</p><h3>Så kan en uppgift och dess data se ut</h3>
-<p>Två exempel i den storlek du hinner bygga på tillfälle 2. Det första blir en assistent, det andra ett litet flöde som hämtar från flera källor. Vill du se hur man kartlägger en hel arbetsprocess finns ett större exempel under <a href="#efter" data-go="efter">Efter kursen</a>.</p>
-<div class="sxgrid"><div class="sx"><p class="sxlvl">Exempel A · en assistent</p><h4>Pressutskick inför en filmpremiär</h4>
+<p>Två exempel i den storlek du hinner bygga på tillfälle 2. Det första blir ett projekt som du chattar med (alternativ 1 i byggguiden), det andra en schemalagd uppgift som hämtar från flera källor (alternativ 4). Vill du se hur man kartlägger en hel arbetsprocess finns ett större exempel under <a href="#efter" data-go="efter">Efter kursen</a>.</p>
+<div class="sxgrid"><div class="sx"><p class="sxlvl">Exempel A · jobba med projekt</p><h4>Pressutskick inför en filmpremiär</h4>
 <p class="sxh">Så gör jag i dag</p><ol><li>Läser in mig på filmen.</li><li>Skriver pressmeddelandet.</li><li>Anpassar det till lokalpress och sociala medier.</li></ol>
 <p class="sxh">Så ser ett bra resultat ut</p><ul><li>Följer vår ton.</li><li>Har rätt fakta om filmen.</li><li>Ett utkast tar tio minuter i stället för en timme.</li></ul>
 <p class="sxh">Det AI behöver</p><ul class="sxdata"><li><span class="act a-upp">Ladda upp</span>Tonalitetsguiden</li><li><span class="act a-upp">Ladda upp</span>Två tidigare pressmeddelanden</li><li><span class="act a-upp">Ladda upp</span>Fakta om filmen från distributören</li><li><span class="act a-ner">Skriv ner</span>Vad lokalpressen brukar nappa på, som bara finns i ditt huvud</li></ul>
-<p class="sxblir"><strong>Blir på tillfälle 2:</strong> ett projekt i Claude eller ChatGPT, eller en agent i Copilot.</p></div><div class="sx"><p class="sxlvl">Exempel B · ett litet flöde</p><h4>Påminnelsemejl inför premiärer</h4>
+<p class="sxblir"><strong>Blir på tillfälle 2:</strong> ett projekt i Claude eller ChatGPT, eller en agent i Copilot.</p></div><div class="sx"><p class="sxlvl">Exempel B · schemalagd uppgift</p><h4>Påminnelsemejl inför premiärer</h4>
 <p class="sxh">Så gör jag i dag</p><ol><li>Kollar i Excel-arket vilka premiärer som är nästa vecka.</li><li>Letar upp vem som ska ha information om vilken film.</li><li>Skriver och skickar mejlen.</li></ol>
 <p class="sxh">Så ser ett bra resultat ut</p><ul><li>Ingen missas.</li><li>Mejlen går ut i tid.</li><li>Jag behöver bara läsa igenom och trycka skicka.</li></ul>
 <p class="sxh">Det AI behöver</p><ul class="sxdata"><li><span class="act a-kop">Koppla</span>Excel-arket med premiärer och kontakter, som ändras ofta</li><li><span class="act a-upp">Ladda upp</span>En mejlmall</li><li><span class="act a-kop">Koppla</span>Mejlen, så att AI kan skapa utkast</li></ul>
@@ -370,7 +377,7 @@ img.addEventListener('touchend',function(e){if(sx===null)return;var dx=e.changed
 <p>Därefter visar jag fler exempel på vad du kan göra med AI. Vi avslutar med att jag bygger en AI-lösning live, steg för steg, så att du ser hur det går till innan du börjar själv. Följ med i guiden under fliken <a href="#bygg" data-go="bygg">Bygg din AI-lösning</a>.</p></article>
 
 <article class="card"><p class="typ">Punkt 1 · workshop <span>40 min</span></p><h3>Bygg en första version</h3>
-<p>Välj nivå utifrån din uppgift: en <strong>assistent</strong> som du pratar med (som exempel A i hemuppgiften) eller ett litet <strong>flöde</strong> som hämtar från flera källor (som exempel B). Ladda upp ditt material och skriv dina instruktioner utifrån mallen i guiden. Jag går runt och hjälper till.</p>
+<p>Välj ett av de fyra alternativen i byggguiden: jobba med projekt (som exempel A i hemuppgiften), jobba i en mapp på datorn, bygg en egen lösning eller jobba med schemalagda uppgifter (som exempel B). Har du inte byggt något förut börjar du med projekt. Ladda upp ditt material och skriv dina instruktioner utifrån mallen i guiden. Jag går runt och hjälper till.</p>
 <div class="note"><strong>Kan du inte använda eget material?</strong> Det finns tre vägar. 1) Be AI ta fram fiktiva exempel som liknar dina riktiga dokument och bygg med dem. 2) Bygg en assistent som inte behöver dokument alls, t ex ett bollplank som utmanar dina idéer eller intervjuar dig om ett projekt (som övning 8 och 11). 3) Bygg Fyrljus kommunikationsassistent med <a href="#ovning" data-go="ovning">övningsmaterialet</a> (övning 7).</div>
 <div class="q"><small>Exempel på vad andra bygger</small>Ansökningsassistent, kommunikationsassistent, omvärldsbevakare, produktionsassistent, kunskapsbank för organisationen eller stöd för publikanalys.</div></article>
 
@@ -412,52 +419,34 @@ img.addEventListener('touchend',function(e){if(sx===null)return;var dx=e.changed
 </tbody></table></div>
 
 <h2 id="guide"><span class="badge nl"></span>Bygg din AI-lösning, steg för steg</h2>
-<p class="lede">Samma principer fungerar i alla tre verktygen: en <strong>instruktion</strong> som beskriver uppdraget, en <strong>kunskapsbank</strong> med ditt eget material och <strong>exempel</strong> på hur ett bra resultat ser ut. Stegen nedan visar hur du bygger en <strong>assistent</strong>. Vill du bygga ett <strong>flöde</strong> som hämtar från flera källor börjar du på samma sätt och kopplar sedan på dina källor. Välj ditt verktyg.</p>
-<div class="seg" role="group" aria-label="Välj verktyg" id="toolSeg">
-<button data-tool="claude" aria-pressed="true">Claude</button>
-<button data-tool="chatgpt" aria-pressed="false">ChatGPT</button>
-<button data-tool="copilot" aria-pressed="false">Microsoft Copilot</button>
+<p class="lede">Samma princip gäller hela vägen: en <strong>instruktion</strong> som beskriver uppdraget, ditt eget <strong>material</strong> och <strong>exempel</strong> på hur ett bra resultat ser ut. Det finns fyra sätt att bygga. Välj det som passar din uppgift, och välj sedan ditt verktyg. Har du inte byggt något förut börjar du med alternativ 1.</p>
+<div class="alttabs" role="group" aria-label="Välj alternativ" id="altSeg">
+<button data-alt="1" aria-pressed="true"><span>Alt 1</span>Jobba med projekt</button>
+<button data-alt="2" aria-pressed="false"><span>Alt 2</span>Jobba i en mapp på datorn</button>
+<button data-alt="3" aria-pressed="false"><span>Alt 3</span>Bygg en egen lösning</button>
+<button data-alt="4" aria-pressed="false"><span>Alt 4</span>Jobba med schemalagda uppgifter</button>
 </div>
+<div class="altinfo" data-altinfo="1">
+<p class="altwhen"><strong>Passar bäst när</strong> du gör liknande texter eller bedömningar om och om igen och vill att AI ska kunna ditt material, din ton och dina regler. Du chattar med den, och den vet redan vad du jobbar med.</p>
+<div class="altex"><p class="typ">Exempel</p><h4>Ansökningsassistenten</h4><p>En producent laddar upp tidigare beviljade ansökningar, finansiärens riktlinjer och projektbeskrivningen. Sedan skriver hon: "Skriv ett utkast till avsnittet om målgrupp." Assistenten frågar efter det som saknas och skriver i hennes stil. Hela exemplet finns <a href="#bygg" data-go="bygg" data-target="ex-ansokan">längre ner</a>. Fler idéer: pressutskick, programtexter, svar på vanliga frågor från publik eller sökande.</p></div>
+</div>
+<div class="altinfo" data-altinfo="2" hidden>
+<p class="altwhen"><strong>Passar bäst när</strong> materialet redan ligger i mappar på datorn, när du vill använda samma material i flera AI-verktyg, eller när du vill att AI ska spara nya filer direkt i mappen. Det kräver datorappen.</p>
+<div class="altex"><p class="typ">Exempel</p><h4>Slutrapporten</h4><p>En producent har en mapp per produktion med ansökan, budget, avtal och pressklipp. Hon skriver: "Läs mappen och skriv ett utkast till slutrapport till Kulturrådet. Spara det som en Word-fil i mappen." Fler idéer: sammanställa underlag inför ett styrelsemöte, sortera och döpa om bildfiler, göra en översikt över allt som finns i ett projekt.</p></div>
+</div>
+<div class="altinfo" data-altinfo="3" hidden>
+<p class="altwhen"><strong>Passar bäst när</strong> flera behöver hitta i samma information, eller när du letar i samma kalkylark eller mappar gång på gång. AI bygger en liten sida eller app av ditt material, och du ändrar den genom att chatta.</p>
+<div class="altex"><p class="typ">Exempel</p><h4>Turnéöversikten</h4><p>Ett scenkonstbolag har turnédatum, spelplatser, kontakter och tekniska krav i ett Excel-ark. AI bygger en sida där teamet filtrerar på månad eller ort och klickar fram kontakt och tekniska krav för varje spelplats. Fler idéer: en sökbar översikt över bidrag och deadlines, en checklista inför premiär som hela teamet bockar av, ett formulär för att samla in uppgifter från konstnärer.</p>
+<div class="prompt"><span class="lab">Prompt att utgå från</span><button class="copy">Kopiera</button><span class="ptxt">Bygg en interaktiv sida utifrån kalkylarket [namn] med turnédatum.
 
-<div class="steps" data-panel="claude">
-<div class="step"><span class="no">01</span><div><p class="t">Öppna Claude</p><p class="d">Logga in på <a href="https://claude.ai" target="_blank" rel="noopener">claude.ai</a> eller i Claude-appen med ditt Pro-konto.</p></div></div>
-<div class="step"><span class="no">02</span><div><p class="t">Skapa ett Project</p><p class="d">Klicka på "Projects" i vänstermenyn och sedan "Create project". Döp det efter din assistent, t ex "Ansökningsassistenten".</p></div></div>
-<div class="step"><span class="no">03</span><div><p class="t">Fyll kunskapsbanken</p><p class="d">Lägg till dina dokument under projektets kunskap (project knowledge): tidigare exempel, mallar, riktlinjer.</p></div></div>
-<div class="step"><span class="no">04</span><div><p class="t">Skriv instruktionerna</p><p class="d">Klicka på "Set project instructions" och klistra in din instruktion. Utgå från mallen nedan.</p></div></div>
-<div class="step"><span class="no">05</span><div><p class="t">Testa och förbättra</p><p class="d">Varje ny chatt i projektet har tillgång till instruktionen och dokumenten. Testa med ett enkelt fall, sedan ett svårare. Justera instruktionen när något blir fel. <strong>Minimikrav:</strong> testa med ett vanligt fall och ett fall där en viktig uppgift saknas. Frågar AI efter det som saknas, eller fyller den i själv?</p></div></div>
-<p class="flodehead"><span>Bygger du ett flöde, som exempel B?</span> Fortsätt med steg 06–08.</p>
-<div class="step"><span class="no">06</span><div><p class="t">Koppla dina källor</p><p class="d">Gå till Inställningar och sedan Kopplingar (Connectors). Koppla t ex Microsoft 365 för Excel i OneDrive och Outlook, eller Google Drive och Gmail. Logga in med kontot där filerna finns.</p></div></div>
-<div class="step"><span class="no">07</span><div><p class="t">Testa en gång i chatten</p><p class="d">Starta en chatt, slå på kopplingarna via + under chattrutan och klistra in flödesprompten nedan. Justera tills resultatet blir rätt.</p></div></div>
-<div class="step"><span class="no">08</span><div><p class="t">Gör det automatiskt</p><p class="d">Klicka på Schemalagt (Scheduled) i sidomenyn, välj Ny uppgift och klistra in prompten. Välj t ex varje måndag kl 8. Finns på alla betalabonnemang.</p></div></div>
-</div>
+Visa en lista över alla speldatum, med filter för månad och ort. När jag klickar på ett datum ska spelplatsens kontaktperson och tekniska krav visas.
 
-<div class="steps" data-panel="chatgpt" hidden>
-<div class="step"><span class="no">01</span><div><p class="t">Öppna ChatGPT</p><p class="d">Logga in på <a href="https://chatgpt.com" target="_blank" rel="noopener">chatgpt.com</a> eller i appen med ditt Plus-konto.</p></div></div>
-<div class="step"><span class="no">02</span><div><p class="t">Skapa ett projekt</p><p class="d">Klicka på "Projekt" i sidomenyn och skapa ett nytt. Ett projekt samlar chattar, filer och instruktioner för ditt eget arbete. Döp det efter din assistent, t ex "Ansökningsassistenten".</p></div></div>
-<div class="step"><span class="no">03</span><div><p class="t">Ladda upp underlag</p><p class="d">Lägg till dina dokument som filer i projektet.</p></div></div>
-<div class="step"><span class="no">04</span><div><p class="t">Skriv instruktionerna</p><p class="d">Klistra in din instruktion i projektets instruktioner. Utgå från mallen nedan.</p></div></div>
-<div class="step"><span class="no">05</span><div><p class="t">Testa och förbättra</p><p class="d">Börja med ett enkelt fall, sedan ett svårare. Justera instruktionen när något blir fel. <strong>Minimikrav:</strong> testa med ett vanligt fall och ett fall där en viktig uppgift saknas. Frågar AI efter det som saknas, eller fyller den i själv?</p></div></div>
-<p class="flodehead"><span>Bygger du ett flöde, som exempel B?</span> Fortsätt med steg 06–08.</p>
-<div class="step"><span class="no">06</span><div><p class="t">Koppla dina källor</p><p class="d">Gå till Inställningar och sedan Appar. Koppla t ex Google Drive, Gmail eller SharePoint. Logga in med kontot där filerna finns.</p></div></div>
-<div class="step"><span class="no">07</span><div><p class="t">Testa en gång i chatten</p><p class="d">Starta en chatt i Work, välj dina appar och klistra in flödesprompten nedan. Justera tills resultatet blir rätt.</p></div></div>
-<div class="step"><span class="no">08</span><div><p class="t">Gör det automatiskt</p><p class="d">Skriv i samma chatt: "Gör detta varje måndag kl 8." Uppgiften hamnar under Schemalagt, där du kan ändra eller pausa den. En schemalagd uppgift i ett projekt kommer inte åt projektets filer, så lägg mejlmallen direkt i prompten.</p></div></div>
+Använd bara uppgifterna i arket. Skriv tydligt om något saknas.</span></div></div>
 </div>
-
-<div class="steps" data-panel="copilot" hidden>
-<div class="step"><span class="no">01</span><div><p class="t">Kontrollera din tillgång</p><p class="d">Copilot ingår i vissa Microsoft 365-licenser. Kolla med din IT-ansvarige vad du har tillgång till, via <a href="https://copilot.microsoft.com" target="_blank" rel="noopener">copilot.microsoft.com</a> eller direkt i Word och Teams.</p></div></div>
-<div class="step"><span class="no">02</span><div><p class="t">Skapa en agent, eller öppna en ny chatt</p><p class="d">Har du Agent Builder kan du skapa en egen agent med instruktioner och kunskap. Annars startar du en ny konversation i Copilot-chatten.</p></div></div>
-<div class="step"><span class="no">03</span><div><p class="t">Ladda upp underlag</p><p class="d">Lägg till kunskap i agenten: ladda upp dokument, eller koppla filer och mappar direkt från SharePoint och OneDrive. Då använder agenten alltid den senaste versionen och du slipper ladda upp på nytt när något ändras. Vilka källor du kan välja beror på din licens.</p></div></div>
-<div class="step"><span class="no">04</span><div><p class="t">Skriv instruktionerna</p><p class="d">Klistra in din instruktion i agentens instruktionsfält, eller inled chatten med den. Utgå från mallen nedan.</p></div></div>
-<div class="step"><span class="no">05</span><div><p class="t">Testa och förbättra</p><p class="d">Börja med ett enkelt fall, sedan ett svårare. Justera instruktionen när något blir fel. <strong>Minimikrav:</strong> testa med ett vanligt fall och ett fall där en viktig uppgift saknas. Frågar AI efter det som saknas, eller fyller den i själv?</p></div></div>
-<p class="flodehead"><span>Bygger du ett flöde, som exempel B?</span> Fortsätt med steg 06–08.</p>
-<div class="step"><span class="no">06</span><div><p class="t">Koppla dina källor</p><p class="d">Med ett jobbkonto når Copilot redan Excel-filer i OneDrive och SharePoint och din Outlook. Lägg filen som kunskap i agenten, eller hänvisa till den i prompten.</p></div></div>
-<div class="step"><span class="no">07</span><div><p class="t">Testa en gång i chatten</p><p class="d">Klistra in flödesprompten nedan i Copilot Chat eller i din agent. Justera tills resultatet blir rätt.</p></div></div>
-<div class="step"><span class="no">08</span><div><p class="t">Gör det automatiskt</p><p class="d">Under svaret väljer du Fler alternativ (…) och sedan Schemalägg. Välj t ex varje måndag. Kräver en Microsoft 365 Copilot-licens.</p></div></div>
-<div class="note"><strong>Fördel med Copilot:</strong> använder din organisation redan Microsoft 365 stannar materialet i samma miljö som Teams, Outlook, Word och Excel. Din organisations egna riktlinjer gäller ändå, så kolla vad som är okej att ladda upp.</div>
-</div>
-<article class="card"><p class="typ">Flödesprompt</p><h3>Utgå från den här när du bygger ett flöde</h3>
-<p>Exemplet bygger på påminnelsemejlen inför premiärer (exempel B). Byt ut detaljerna mot din egen uppgift.</p>
-<div class="prompt"><span class="lab">Prompt</span><button class="copy">Kopiera</button><span class="ptxt">Läs Excel-arket [namn eller länk] med premiärer och kontakter.
+<div class="altinfo" data-altinfo="4" hidden>
+<p class="altwhen"><strong>Passar bäst när</strong> samma uppgift ska göras med jämna mellanrum och informationen ligger på flera ställen, t ex i mejl, kalender och kalkylark.</p>
+<div class="altex"><p class="typ">Exempel</p><h4>Måndagsbrevet</h4><p>Varje måndag kl 8 hämtar AI veckans premiärer från kalkylarket och skriver utkast till påminnelsemejl till varje filmare. Du läser igenom och skickar själv. Det är exempel B i hemuppgiften. Fler idéer: en veckosammanfattning av nya utlysningar, påminnelser om deadlines, en sammanställning av pressbevakning.</p>
+<div class="prompt"><span class="lab">Prompt att utgå från</span><button class="copy">Kopiera</button><span class="ptxt">Läs Excel-arket [namn eller länk] med premiärer och kontakter.
 
 1. Hitta alla premiärer de kommande sju dagarna.
 2. Ta reda på vem som ska ha information om varje film.
@@ -467,8 +456,89 @@ Skicka ingenting. Visa utkasten i en lista så att jag kan läsa igenom dem. Om 
 
 Mejlmall:
 [klistra in din mall]</span></div>
-<div class="note"><strong>Låt AI skapa utkast, inte skicka.</strong> Du läser igenom och skickar själv. Det är tryggare, och det är du som står för det som går ut.</div></article>
-
+<div class="note"><strong>Låt AI skapa utkast, inte skicka.</strong> Du läser igenom och skickar själv. Det är tryggare, och det är du som står för det som går ut.</div></div>
+</div>
+<div class="seg" role="group" aria-label="Välj verktyg" id="toolSeg">
+<button data-tool="claude" aria-pressed="true">Claude</button>
+<button data-tool="chatgpt" aria-pressed="false">ChatGPT</button>
+<button data-tool="copilot" aria-pressed="false">Microsoft Copilot</button>
+</div>
+<div class="steps" data-alt="1" data-panel="claude" hidden>
+<div class="step"><span class="no">01</span><div><p class="t">Öppna Claude</p><p class="d">Logga in på <a href="https://claude.ai" target="_blank" rel="noopener">claude.ai</a> eller i Claude-appen med ditt Pro-konto.</p></div></div>
+<div class="step"><span class="no">02</span><div><p class="t">Skapa ett Project</p><p class="d">Klicka på "Projects" i vänstermenyn och sedan "Create project". Döp det efter din assistent, t ex "Ansökningsassistenten".</p></div></div>
+<div class="step"><span class="no">03</span><div><p class="t">Fyll kunskapsbanken</p><p class="d">Lägg till dina dokument under projektets kunskap (project knowledge): tidigare exempel, mallar, riktlinjer.</p></div></div>
+<div class="step"><span class="no">04</span><div><p class="t">Skriv instruktionerna</p><p class="d">Klicka på "Set project instructions" och klistra in din instruktion. Utgå från mallen nedan.</p></div></div>
+<div class="step"><span class="no">05</span><div><p class="t">Testa och förbättra</p><p class="d">Varje ny chatt i projektet har tillgång till instruktionen och dokumenten. Testa med ett enkelt fall, sedan ett svårare. Justera instruktionen när något blir fel. <strong>Minimikrav:</strong> testa med ett vanligt fall och ett fall där en viktig uppgift saknas. Frågar AI efter det som saknas, eller fyller den i själv?</p></div></div>
+</div>
+<div class="steps" data-alt="1" data-panel="chatgpt" hidden>
+<div class="step"><span class="no">01</span><div><p class="t">Öppna ChatGPT</p><p class="d">Logga in på <a href="https://chatgpt.com" target="_blank" rel="noopener">chatgpt.com</a> eller i appen med ditt Plus-konto.</p></div></div>
+<div class="step"><span class="no">02</span><div><p class="t">Skapa ett projekt</p><p class="d">Klicka på "Projekt" i sidomenyn och skapa ett nytt. Ett projekt samlar chattar, filer och instruktioner för ditt eget arbete. Döp det efter din assistent, t ex "Ansökningsassistenten".</p></div></div>
+<div class="step"><span class="no">03</span><div><p class="t">Ladda upp underlag</p><p class="d">Lägg till dina dokument som filer i projektet.</p></div></div>
+<div class="step"><span class="no">04</span><div><p class="t">Skriv instruktionerna</p><p class="d">Klistra in din instruktion i projektets instruktioner. Utgå från mallen nedan.</p></div></div>
+<div class="step"><span class="no">05</span><div><p class="t">Testa och förbättra</p><p class="d">Börja med ett enkelt fall, sedan ett svårare. Justera instruktionen när något blir fel. <strong>Minimikrav:</strong> testa med ett vanligt fall och ett fall där en viktig uppgift saknas. Frågar AI efter det som saknas, eller fyller den i själv?</p></div></div>
+</div>
+<div class="steps" data-alt="1" data-panel="copilot" hidden>
+<div class="step"><span class="no">01</span><div><p class="t">Kontrollera din tillgång</p><p class="d">Copilot ingår i vissa Microsoft 365-licenser. Kolla med din IT-ansvarige vad du har tillgång till, via <a href="https://copilot.microsoft.com" target="_blank" rel="noopener">copilot.microsoft.com</a> eller direkt i Word och Teams.</p></div></div>
+<div class="step"><span class="no">02</span><div><p class="t">Skapa ett projekt eller en agent</p><p class="d">Har du en Microsoft 365 Copilot-licens hittar du Projekt i vänstermenyn i Copilot-appen. Skapa ett nytt och döp det, t ex "Ansökningsassistenten". Har du inte Projekt skapar du en agent med Agent Builder, eller startar en ny chatt.</p></div></div>
+<div class="step"><span class="no">03</span><div><p class="t">Ladda upp underlag</p><p class="d">Lägg till filer i projektet, eller kunskap i agenten: ladda upp dokument, eller koppla filer och mappar direkt från SharePoint och OneDrive. Då använder agenten alltid den senaste versionen och du slipper ladda upp på nytt när något ändras. Vilka källor du kan välja beror på din licens.</p></div></div>
+<div class="step"><span class="no">04</span><div><p class="t">Skriv instruktionerna</p><p class="d">Klistra in din instruktion i projektets eller agentens instruktioner, eller inled chatten med den. Utgå från mallen nedan.</p></div></div>
+<div class="step"><span class="no">05</span><div><p class="t">Testa och förbättra</p><p class="d">Börja med ett enkelt fall, sedan ett svårare. Justera instruktionen när något blir fel. <strong>Minimikrav:</strong> testa med ett vanligt fall och ett fall där en viktig uppgift saknas. Frågar AI efter det som saknas, eller fyller den i själv?</p></div></div>
+<div class="note"><strong>Fördel med Copilot:</strong> använder din organisation redan Microsoft 365 stannar materialet i samma miljö som Teams, Outlook, Word och Excel. Din organisations egna riktlinjer gäller ändå, så kolla vad som är okej att ladda upp.</div>
+</div>
+<div class="steps" data-alt="2" data-panel="claude" hidden>
+<div class="step"><span class="no">01</span><div><p class="t">Gör i ordning mappen</p><p class="d">Skapa en mapp för uppgiften, t ex "Slutrapporter", och lägg dina underlag och några bra exempel där. Lägg bara det AI behöver i mappen.</p></div></div>
+<div class="step"><span class="no">02</span><div><p class="t">Skriv instruktionen i en fil</p><p class="d">Spara instruktionen som en textfil i mappen, t ex <em>instruktioner.md</em>. Utgå från mallen nedan. Då följer instruktionen med mappen, oavsett vilket AI-verktyg du använder.</p></div></div>
+<div class="step"><span class="no">03</span><div><p class="t">Öppna datorappen och välj mappen</p><p class="d">Öppna Claude-appen på datorn. Klicka på + i chattrutan och välj att lägga till en mapp. Claude jobbar bara i den mapp du väljer, och appen behöver vara öppen medan Claude jobbar.</p></div></div>
+<div class="step"><span class="no">04</span><div><p class="t">Testa och förbättra</p><p class="d">Börja med "Läs instruktioner.md och gör sedan …". <strong>Minimikrav:</strong> testa med ett vanligt fall och ett fall där en viktig uppgift saknas. Frågar AI efter det som saknas, eller fyller den i själv?</p></div></div>
+</div>
+<div class="steps" data-alt="2" data-panel="chatgpt" hidden>
+<div class="step"><span class="no">01</span><div><p class="t">Gör i ordning mappen</p><p class="d">Skapa en mapp för uppgiften, t ex "Slutrapporter", och lägg dina underlag och några bra exempel där. Lägg bara det AI behöver i mappen.</p></div></div>
+<div class="step"><span class="no">02</span><div><p class="t">Skriv instruktionen i en fil</p><p class="d">Spara instruktionen som en textfil i mappen, t ex <em>instruktioner.md</em>. Utgå från mallen nedan. Då följer instruktionen med mappen, oavsett vilket AI-verktyg du använder.</p></div></div>
+<div class="step"><span class="no">03</span><div><p class="t">Öppna datorappen och välj mappen</p><p class="d">Öppna ChatGPT-appen på datorn och gå till Work. Välj <strong>På din dator</strong> via molnikonen under chattrutan och välj sedan mappen. I molnläget går det inte att välja mapp.</p></div></div>
+<div class="step"><span class="no">04</span><div><p class="t">Testa och förbättra</p><p class="d">Börja med "Läs instruktioner.md och gör sedan …". <strong>Minimikrav:</strong> testa med ett vanligt fall och ett fall där en viktig uppgift saknas. Frågar AI efter det som saknas, eller fyller den i själv?</p></div></div>
+</div>
+<div class="steps" data-alt="2" data-panel="copilot" hidden>
+<div class="step"><span class="no">01</span><div><p class="t">Lägg mappen i OneDrive eller SharePoint</p><p class="d">Copilot jobbar inte i mappar på din dator. Motsvarigheten är en mapp i OneDrive eller SharePoint med dina underlag och några bra exempel.</p></div></div>
+<div class="step"><span class="no">02</span><div><p class="t">Skriv instruktionen</p><p class="d">Spara instruktionen som ett dokument i mappen, eller skriv den direkt i projektets eller agentens instruktioner. Utgå från mallen nedan.</p></div></div>
+<div class="step"><span class="no">03</span><div><p class="t">Koppla mappen</p><p class="d">Lägg till filerna i ett projekt, eller mappen som kunskap i en agent. Då använder Copilot alltid den senaste versionen av filerna.</p></div></div>
+<div class="step"><span class="no">04</span><div><p class="t">Testa och förbättra</p><p class="d"><strong>Minimikrav:</strong> testa med ett vanligt fall och ett fall där en viktig uppgift saknas. Frågar AI efter det som saknas, eller fyller den i själv?</p></div></div>
+</div>
+<div class="steps" data-alt="3" data-panel="claude" hidden>
+<div class="step"><span class="no">01</span><div><p class="t">Slå på rätt inställning</p><p class="d">Gå till Inställningar och sedan Funktioner (Capabilities). Slå på kodkörning och filskapande (Code execution and file creation). Utan den kan Claude inte bygga sidor.</p></div></div>
+<div class="step"><span class="no">02</span><div><p class="t">Utgå från ditt material</p><p class="d">Öppna ditt projekt, eller starta en ny chatt och ladda upp kalkylarket.</p></div></div>
+<div class="step"><span class="no">03</span><div><p class="t">Beskriv sidan</p><p class="d">Klistra in prompten ovan och anpassa den. Sidan visas bredvid chatten.</p></div></div>
+<div class="step"><span class="no">04</span><div><p class="t">Justera genom att chatta</p><p class="d">Skriv t ex "lägg till en sökruta" eller "gör texten större". Kontrollera några uppgifter mot originalet så att inget har blivit fel.</p></div></div>
+<div class="step"><span class="no">05</span><div><p class="t">Dela</p><p class="d">Klicka på Dela (Share). Ändras underlaget ber du Claude bygga om sidan.</p></div></div>
+</div>
+<div class="steps" data-alt="3" data-panel="chatgpt" hidden>
+<div class="step"><span class="no">01</span><div><p class="t">Utgå från ditt material</p><p class="d">Öppna ditt projekt, eller starta en ny chatt och ladda upp kalkylarket.</p></div></div>
+<div class="step"><span class="no">02</span><div><p class="t">Beskriv sidan</p><p class="d">Börja prompten med "Använd canvas" och klistra sedan in prompten ovan. Canvas finns på webben och i datorappen.</p></div></div>
+<div class="step"><span class="no">03</span><div><p class="t">Förhandsgranska</p><p class="d">Sidan visas i canvas till höger. Där kan du se och klicka i den direkt.</p></div></div>
+<div class="step"><span class="no">04</span><div><p class="t">Justera genom att chatta</p><p class="d">Skriv t ex "lägg till en sökruta". Kontrollera några uppgifter mot originalet så att inget har blivit fel.</p></div></div>
+<div class="step"><span class="no">05</span><div><p class="t">Dela</p><p class="d">Dela sidan via verktygsfältet i canvas.</p></div></div>
+</div>
+<div class="steps" data-alt="3" data-panel="copilot" hidden>
+<div class="step"><span class="no">01</span><div><p class="t">Utgå från ditt material</p><p class="d">Öppna Copilot Chat med ditt jobbkonto och ladda upp kalkylarket, eller hänvisa till filen i OneDrive.</p></div></div>
+<div class="step"><span class="no">02</span><div><p class="t">Beskriv sidan</p><p class="d">Klistra in prompten ovan och be om en interaktiv översikt.</p></div></div>
+<div class="step"><span class="no">03</span><div><p class="t">Öppna i Pages</p><p class="d">Klicka på pennikonen under svaret för att öppna det i Pages. Där kan sidan visas och köras. Pages fungerar med jobbkonto, även utan Copilot-licens.</p></div></div>
+<div class="step"><span class="no">04</span><div><p class="t">Justera och dela</p><p class="d">Fortsätt chatta för att ändra sidan och dela den med kollegor. Kontrollera några uppgifter mot originalet.</p></div></div>
+<div class="step"><span class="no">05</span><div><p class="t">Har du Cowork?</p><p class="d">Med en Microsoft 365 Copilot-licens och Cowork kan du skriva <strong>/app</strong> och bygga en app som du kan dela i organisationen.</p></div></div>
+</div>
+<div class="steps" data-alt="4" data-panel="claude" hidden>
+<div class="step"><span class="no">01</span><div><p class="t">Koppla dina källor</p><p class="d">Gå till Inställningar och sedan Kopplingar (Connectors). Koppla t ex Microsoft 365 för Excel i OneDrive och Outlook, eller Google Drive och Gmail. Logga in med kontot där filerna finns.</p></div></div>
+<div class="step"><span class="no">02</span><div><p class="t">Testa en gång i chatten</p><p class="d">Starta en chatt, slå på kopplingarna via + under chattrutan och klistra in prompten ovan. Justera tills resultatet blir rätt.</p></div></div>
+<div class="step"><span class="no">03</span><div><p class="t">Gör det automatiskt</p><p class="d">Klicka på Scheduled i vänstermenyn och sedan New task. Välj Create with Claude, så hjälper Claude dig, eller Set up manually och klistra in prompten. Välj t ex varje måndag kl 8. Du kan också välja en mapp som Claude ska jobba i. Då körs uppgiften på din dator, och appen behöver vara igång. Finns på alla betalabonnemang.</p></div></div>
+</div>
+<div class="steps" data-alt="4" data-panel="chatgpt" hidden>
+<div class="step"><span class="no">01</span><div><p class="t">Koppla dina källor</p><p class="d">Gå till Inställningar och sedan Appar. Koppla t ex Google Drive, Gmail eller SharePoint. Logga in med kontot där filerna finns.</p></div></div>
+<div class="step"><span class="no">02</span><div><p class="t">Testa en gång i chatten</p><p class="d">Starta en chatt i Work, välj dina appar och klistra in prompten ovan. Justera tills resultatet blir rätt.</p></div></div>
+<div class="step"><span class="no">03</span><div><p class="t">Gör det automatiskt</p><p class="d">Skriv i samma chatt: "Gör detta varje måndag kl 8." Uppgiften hamnar under Schemalagt, där du kan ändra eller pausa den. En schemalagd uppgift i ett projekt kommer inte åt projektets filer, så lägg mejlmallen direkt i prompten.</p></div></div>
+</div>
+<div class="steps" data-alt="4" data-panel="copilot" hidden>
+<div class="step"><span class="no">01</span><div><p class="t">Koppla dina källor</p><p class="d">Med ett jobbkonto når Copilot redan Excel-filer i OneDrive och SharePoint och din Outlook. Lägg filen som kunskap i agenten, eller hänvisa till den i prompten.</p></div></div>
+<div class="step"><span class="no">02</span><div><p class="t">Testa en gång i chatten</p><p class="d">Klistra in prompten ovan i Copilot Chat eller i din agent. Justera tills resultatet blir rätt.</p></div></div>
+<div class="step"><span class="no">03</span><div><p class="t">Gör det automatiskt</p><p class="d">Under svaret väljer du Fler alternativ (…) och sedan Schemalägg. Funktionen håller på att byta namn till Schemalagda uppgifter. Välj t ex varje måndag. Kräver en Microsoft 365 Copilot-licens.</p></div></div>
+</div>
 
 <h2><span class="badge nl"></span>Mall: Instruera din AI-assistent</h2>
 <p class="lede">Fyll i utifrån din egen verksamhet och det du vill ha hjälp med. En assistent behöver inte vara något som man delegerar en hel arbetsuppgift till. Den kan lika gärna vara något man bygger för att bli bättre på sitt eget jobb.</p>
@@ -492,7 +562,7 @@ Det här får assistenten inte göra:
 
 Var tydlig med vad som kommer från mitt material och vad som är dina egna förslag eller antaganden. Hänvisa till källan när det är viktigt. Säg till om information saknas eller är motstridig. Fråga hellre än att gissa.</span></div>
 
-<h2><span class="badge nl"></span>Exempel: Ansökningsassistenten</h2>
+<h2 id="ex-ansokan"><span class="badge nl"></span>Exempel: Ansökningsassistenten</h2>
 <p class="lede">Det här exemplet bygger vi live på tillfälle 2. Testa gärna själv med det fiktiva <a href="#ovning" data-go="ovning">övningsmaterialet</a>.</p>
 <div class="prompt"><span class="lab">Instruktion att kopiera</span><button class="copy">Kopiera</button><span class="ptxt">Du är min ansökningsassistent. Jag är frilansande producent inom scenkonst och söker projektstöd från kulturfonder och regioner.
 
@@ -825,10 +895,17 @@ f.addEventListener('load',function(){fit();setTimeout(fit,300)});window.addEvent
 
   // verktyg
   var seg=[].slice.call(document.querySelectorAll('#toolSeg button'));
-  function tool(t){seg.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.tool===t)});
-    document.querySelectorAll('[data-panel]').forEach(function(p){p.hidden=p.dataset.panel!==t});store.set('me-tool',t)}
+  var alts=[].slice.call(document.querySelectorAll('#altSeg button'));
+  var curT='claude',curA='1';
+  function render(){seg.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.tool===curT)});
+    alts.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.alt===curA)});
+    document.querySelectorAll('[data-panel]').forEach(function(p){p.hidden=!(p.dataset.panel===curT&&(!p.dataset.alt||p.dataset.alt===curA))});
+    document.querySelectorAll('[data-altinfo]').forEach(function(p){p.hidden=p.dataset.altinfo!==curA})}
+  function tool(t){curT=t;store.set('me-tool',t);render()}
+  function alt(a){curA=a;store.set('me-alt',a);render()}
   seg.forEach(function(b){b.addEventListener('click',function(){tool(b.dataset.tool)})});
-  tool(store.get('me-tool')||'claude');
+  alts.forEach(function(b){b.addEventListener('click',function(){alt(b.dataset.alt)})});
+  curT=store.get('me-tool')||'claude';curA=store.get('me-alt')||'1';render();
 
   // kopiera
   function copy(text,btn,label){
