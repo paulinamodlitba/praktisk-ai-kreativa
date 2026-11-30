@@ -182,6 +182,8 @@ footer b{color:var(--ink2)}
 .a-upp{background:var(--tvbg);color:var(--tv)}.a-kop{background:var(--nlbg);color:var(--nl)}.a-ner{background:var(--warmbg);color:var(--warm)}
 .sx .sxblir{margin-top:12px;font-size:13.5px;border-top:1px solid var(--line);padding-top:10px}
 @media(max-width:720px){.sxgrid{grid-template-columns:1fr}}
+.flodehead{max-width:none;margin:18px 0 6px;padding-top:14px;border-top:1px dashed var(--axis);font-size:13.5px;color:var(--ink2)}
+.flodehead span{font-weight:700;color:var(--nl)}
 </style>
 </head>
 <body>
@@ -419,6 +421,10 @@ img.addEventListener('touchend',function(e){if(sx===null)return;var dx=e.changed
 <div class="step"><span class="no">03</span><div><p class="t">Fyll kunskapsbanken</p><p class="d">Lägg till dina dokument under projektets kunskap (project knowledge): tidigare exempel, mallar, riktlinjer.</p></div></div>
 <div class="step"><span class="no">04</span><div><p class="t">Skriv instruktionerna</p><p class="d">Klicka på "Set project instructions" och klistra in din instruktion. Utgå från mallen nedan.</p></div></div>
 <div class="step"><span class="no">05</span><div><p class="t">Testa och förbättra</p><p class="d">Varje ny chatt i projektet har tillgång till instruktionen och dokumenten. Testa med ett enkelt fall, sedan ett svårare. Justera instruktionen när något blir fel.</p></div></div>
+<p class="flodehead"><span>Bygger du ett flöde, som exempel B?</span> Fortsätt med steg 06–08.</p>
+<div class="step"><span class="no">06</span><div><p class="t">Koppla dina källor</p><p class="d">Gå till Inställningar och sedan Kopplingar (Connectors). Koppla t ex Microsoft 365 för Excel i OneDrive och Outlook, eller Google Drive och Gmail. Logga in med kontot där filerna finns.</p></div></div>
+<div class="step"><span class="no">07</span><div><p class="t">Testa en gång i chatten</p><p class="d">Starta en chatt, slå på kopplingarna via + under chattrutan och klistra in flödesprompten nedan. Justera tills resultatet blir rätt.</p></div></div>
+<div class="step"><span class="no">08</span><div><p class="t">Gör det automatiskt</p><p class="d">Klicka på Schemalagt (Scheduled) i sidomenyn, välj Ny uppgift och klistra in prompten. Välj t ex varje måndag kl 8. Finns på alla betalabonnemang.</p></div></div>
 </div>
 
 <div class="steps" data-panel="chatgpt" hidden>
@@ -427,6 +433,10 @@ img.addEventListener('touchend',function(e){if(sx===null)return;var dx=e.changed
 <div class="step"><span class="no">03</span><div><p class="t">Ladda upp underlag</p><p class="d">Lägg till dina dokument som filer i projektet.</p></div></div>
 <div class="step"><span class="no">04</span><div><p class="t">Skriv instruktionerna</p><p class="d">Klistra in din instruktion i projektets instruktioner. Utgå från mallen nedan.</p></div></div>
 <div class="step"><span class="no">05</span><div><p class="t">Testa och förbättra</p><p class="d">Börja med ett enkelt fall, sedan ett svårare. Justera instruktionen när något blir fel.</p></div></div>
+<p class="flodehead"><span>Bygger du ett flöde, som exempel B?</span> Fortsätt med steg 06–08.</p>
+<div class="step"><span class="no">06</span><div><p class="t">Koppla dina källor</p><p class="d">Gå till Inställningar och sedan Appar. Koppla t ex Google Drive, Gmail eller SharePoint. Logga in med kontot där filerna finns.</p></div></div>
+<div class="step"><span class="no">07</span><div><p class="t">Testa en gång i chatten</p><p class="d">Starta en chatt i Work, välj dina appar och klistra in flödesprompten nedan. Justera tills resultatet blir rätt.</p></div></div>
+<div class="step"><span class="no">08</span><div><p class="t">Gör det automatiskt</p><p class="d">Skriv i samma chatt: "Gör detta varje måndag kl 8." Uppgiften hamnar under Schemalagt, där du kan ändra eller pausa den. En schemalagd uppgift i ett projekt kommer inte åt projektets filer, så lägg mejlmallen direkt i prompten.</p></div></div>
 </div>
 
 <div class="steps" data-panel="copilot" hidden>
@@ -435,8 +445,26 @@ img.addEventListener('touchend',function(e){if(sx===null)return;var dx=e.changed
 <div class="step"><span class="no">03</span><div><p class="t">Ladda upp underlag</p><p class="d">Lägg till kunskap i agenten: ladda upp dokument, eller koppla filer och mappar direkt från SharePoint och OneDrive. Då använder agenten alltid den senaste versionen och du slipper ladda upp på nytt när något ändras. Vilka källor du kan välja beror på din licens.</p></div></div>
 <div class="step"><span class="no">04</span><div><p class="t">Skriv instruktionerna</p><p class="d">Klistra in din instruktion i agentens instruktionsfält, eller inled chatten med den. Utgå från mallen nedan.</p></div></div>
 <div class="step"><span class="no">05</span><div><p class="t">Testa och förbättra</p><p class="d">Börja med ett enkelt fall, sedan ett svårare. Justera instruktionen när något blir fel.</p></div></div>
+<p class="flodehead"><span>Bygger du ett flöde, som exempel B?</span> Fortsätt med steg 06–08.</p>
+<div class="step"><span class="no">06</span><div><p class="t">Koppla dina källor</p><p class="d">Med ett jobbkonto når Copilot redan Excel-filer i OneDrive och SharePoint och din Outlook. Lägg filen som kunskap i agenten, eller hänvisa till den i prompten.</p></div></div>
+<div class="step"><span class="no">07</span><div><p class="t">Testa en gång i chatten</p><p class="d">Klistra in flödesprompten nedan i Copilot Chat eller i din agent. Justera tills resultatet blir rätt.</p></div></div>
+<div class="step"><span class="no">08</span><div><p class="t">Gör det automatiskt</p><p class="d">Under svaret väljer du Fler alternativ (…) och sedan Schemalägg. Välj t ex varje måndag. Kräver en Microsoft 365 Copilot-licens.</p></div></div>
 <div class="note"><strong>Fördel med Copilot:</strong> använder din organisation redan Microsoft 365 stannar materialet i samma miljö som Teams, Outlook, Word och Excel. Din organisations egna riktlinjer gäller ändå, så kolla vad som är okej att ladda upp.</div>
 </div>
+<article class="card"><p class="typ">Flödesprompt</p><h3>Utgå från den här när du bygger ett flöde</h3>
+<p>Exemplet bygger på påminnelsemejlen inför premiärer (exempel B). Byt ut detaljerna mot din egen uppgift.</p>
+<div class="prompt"><span class="lab">Prompt</span><button class="copy">Kopiera</button><span class="ptxt">Läs Excel-arket [namn eller länk] med premiärer och kontakter.
+
+1. Hitta alla premiärer de kommande sju dagarna.
+2. Ta reda på vem som ska ha information om varje film.
+3. Skriv ett mejlutkast till varje person utifrån mejlmallen nedan. Använd filmens titel, datum och plats från arket.
+
+Skicka ingenting. Visa utkasten i en lista så att jag kan läsa igenom dem. Om något saknas i arket, skriv det tydligt.
+
+Mejlmall:
+[klistra in din mall]</span></div>
+<div class="note"><strong>Låt AI skapa utkast, inte skicka.</strong> Du läser igenom och skickar själv. Det är tryggare, och det är du som står för det som går ut.</div></article>
+
 
 <h2><span class="badge nl"></span>Mall: Instruera din AI-assistent</h2>
 <p class="lede">Fyll i utifrån din egen verksamhet och det du vill ha hjälp med. En assistent behöver inte vara något som man delegerar en hel arbetsuppgift till. Den kan lika gärna vara något man bygger för att bli bättre på sitt eget jobb.</p>
