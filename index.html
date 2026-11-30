@@ -37,9 +37,9 @@ p{max-width:72ch}
 [hidden]{display:none!important}
 
 /* flikar */
-.tabs{display:flex;gap:8px;margin:22px 0 6px;padding:12px 0;border-bottom:1px solid var(--line);overflow-x:auto;position:sticky;top:0;background:var(--bg);z-index:5;scrollbar-width:none;-webkit-user-select:none;user-select:none}
+.tabs{display:flex;gap:6px;margin:22px 0 6px;padding:12px 0;border-bottom:1px solid var(--line);overflow-x:auto;position:sticky;top:0;background:var(--bg);z-index:5;scrollbar-width:none;-webkit-user-select:none;user-select:none}
 .tabs::-webkit-scrollbar{display:none}
-.tabs button{font:inherit;font-size:14.5px;font-weight:600;border:1px solid var(--axis);background:var(--surf);color:var(--ink);padding:9px 16px;cursor:pointer;
+.tabs button{font:inherit;font-size:14px;font-weight:600;border:1px solid var(--axis);background:var(--surf);color:var(--ink);padding:9px 12px;cursor:pointer;
 border-radius:999px;display:flex;align-items:center;gap:8px;white-space:nowrap;transition:background .15s,border-color .15s,color .15s}
 .tabs button:hover{border-color:var(--ink)}
 .tabs button[aria-selected=true]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
@@ -169,6 +169,19 @@ footer b{color:var(--ink2)}
 .ovlayer span{font-size:13px;color:var(--ink2)}
 .ovf{font-size:13px;color:var(--mut);margin:12px 0 0}
 @media(max-width:720px){.orgviz{grid-template-columns:1fr}}
+.sxgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}
+.sx{border:1px solid var(--line);border-radius:12px;padding:16px;background:var(--bg)}
+.sxlvl{font-size:11px;letter-spacing:.07em;text-transform:uppercase;font-weight:700;color:var(--tv);margin:0}
+.sx h4{margin:4px 0 6px;font-size:16px}
+.sx .sxh{font-size:12.5px;font-weight:700;color:var(--ink);margin:12px 0 4px}
+.sx ol,.sx ul{margin:0;padding-left:18px;font-size:14px;color:var(--ink2)}
+.sx li{margin:3px 0}
+.sx ul.sxdata{list-style:none;padding:0}
+.sx ul.sxdata li{display:flex;gap:8px;align-items:flex-start}
+.act{flex:none;font-size:11.5px;font-weight:700;border-radius:20px;padding:1px 8px;margin-top:1px}
+.a-upp{background:var(--tvbg);color:var(--tv)}.a-kop{background:var(--nlbg);color:var(--nl)}.a-ner{background:var(--warmbg);color:var(--warm)}
+.sx .sxblir{margin-top:12px;font-size:13.5px;border-top:1px solid var(--line);padding-top:10px}
+@media(max-width:720px){.sxgrid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -199,6 +212,7 @@ footer b{color:var(--ink2)}
 <button role="tab" data-tab="t2" aria-selected="false">Tillfälle 2 <span class="n">9/12</span></button>
 <button role="tab" data-tab="bygg" aria-selected="false">Bygg din assistent</button>
 <button role="tab" data-tab="ovning" aria-selected="false">Övningsmaterial</button>
+<button role="tab" data-tab="efter" aria-selected="false">Efter kursen</button>
 </nav>
 
 <!-- ===================== FÖRBERED ===================== -->
@@ -310,18 +324,23 @@ img.addEventListener('touchend',function(e){if(sx===null)return;var dx=e.changed
 <ol class="plain">
 <li><strong>Välj din arbetsprocess.</strong> Fundera vidare på kartläggningen från slutet av tillfälle 1: vilka är dina viktigaste arbetsprocesser, och vilken av dem vill du bygga din assistent kring? Välj en.</li>
 <li><strong>Kartlägg och dokumentera processen.</strong> Beskriv så gott du kan hur den går till i dag: vilka steg den har, vem som gör vad, vilka beslut som fattas längs vägen och hur ett riktigt bra resultat ser ut. En lista, några anteckningar eller en enkel skiss räcker. Det här beskriver processen i sig, så du behöver inte samla något material för det.</li>
-<li><strong>Kartlägg datan som används i processen.</strong> Vilken information behövs, och var finns den sparad i dag? T ex i mejlen, på datorn, i Google Drive, Teams eller SharePoint, i kalkylark, i pärmar eller i huvudet på en kollega. Samla det du kan, till exempel tidigare ansökningar, mallar, riktlinjer, rapporter, data och bra exempel, och skriv ner det som bara finns i någons huvud. Behöver din idé hämta från flera källor eller ske automatiskt, t ex varje vecka? Lista källorna och kolla att du kan logga in på dem. Ta bara med sådant du får dela med ett AI-verktyg, och kolla din organisations egna riktlinjer. Får du inte använda verkligt material? Be AI ta fram fiktiva exempel som liknar dina. Att stryka namn räcker inte alltid för att anonymisera, eftersom detaljer också kan avslöja vem det handlar om. Du kan också öva med det färdiga <a href="#ovning" data-go="ovning">övningsmaterialet</a>. Fundera gärna också på hur du kan samla din kunskap på ett ställe som flera AI-verktyg kan använda, se <a href="#bygg" data-go="bygg" data-target="organisera">Organisera ditt AI-arbete</a>.</li>
+<li><strong>Kartlägg datan som används i processen.</strong> Vilken information behövs, och var finns den sparad i dag? T ex i mejlen, på datorn, i Google Drive, Teams eller SharePoint, i kalkylark, i pärmar eller i huvudet på en kollega. Samla det du kan, till exempel tidigare ansökningar, mallar, riktlinjer, rapporter, data och bra exempel, och skriv ner det som bara finns i någons huvud. Behöver din idé hämta från flera källor eller ske automatiskt, t ex varje vecka? Lista källorna och kolla att du kan logga in på dem. Ta bara med sådant du får dela med ett AI-verktyg, och kolla din organisations egna riktlinjer. Får du inte använda verkligt material? Be AI ta fram fiktiva exempel som liknar dina. Att stryka namn räcker inte alltid för att anonymisera, eftersom detaljer också kan avslöja vem det handlar om. Du kan också öva med det färdiga <a href="#ovning" data-go="ovning">övningsmaterialet</a>. Fundera gärna också på hur du kan samla din kunskap på ett ställe som flera AI-verktyg kan använda, se <a href="#efter" data-go="efter" data-target="organisera">Organisera ditt AI-arbete</a> under fliken Efter kursen.</li>
 <li><strong>Bolla idén</strong> med en kollega eller någon i din bransch om du har möjlighet.</li>
 </ol></article>
-<article class="card mel"><p class="typ">Exempel till hemuppgiften</p>
-<iframe id="kartFrame" src="kartlaggning.html" title="Exempel på kartläggning av en arbetsprocess" style="width:100%;height:2000px;border:0;border-radius:10px;display:block" loading="lazy"></iframe>
-<a class="cta ghost" href="kartlaggning.html" target="_blank" rel="noopener">Öppna exemplet i eget fönster</a>
-<script>
-(function(){var f=document.getElementById('kartFrame');function fit(){try{var d=f.contentDocument;if(d&&d.body){f.style.height=d.documentElement.scrollHeight+'px'}}catch(e){}}
-f.addEventListener('load',function(){fit();setTimeout(fit,300)});window.addEventListener('resize',function(){setTimeout(fit,150)});})();
-</script></article>
 
 
+
+<article class="card mel"><p class="typ">Exempel till hemuppgiften</p><h3>Så kan en uppgift och dess data se ut</h3>
+<p>Två exempel i den storlek du hinner bygga på tillfälle 2. Det första blir en assistent, det andra ett litet flöde som hämtar från flera källor. Vill du se hur man kartlägger en hel arbetsprocess finns ett större exempel under <a href="#efter" data-go="efter">Efter kursen</a>.</p>
+<div class="sxgrid"><div class="sx"><p class="sxlvl">Exempel A · en assistent</p><h4>Pressutskick inför en filmpremiär</h4>
+<p class="sxh">Så gör jag i dag</p><ol><li>Läser in mig på filmen.</li><li>Skriver pressmeddelandet.</li><li>Anpassar det till lokalpress och sociala medier.</li></ol>
+<p class="sxh">Så ser ett bra resultat ut</p><ul><li>Följer vår ton.</li><li>Har rätt fakta om filmen.</li><li>Ett utkast tar tio minuter i stället för en timme.</li></ul>
+<p class="sxh">Det AI behöver</p><ul class="sxdata"><li><span class="act a-upp">Ladda upp</span>Tonalitetsguiden</li><li><span class="act a-upp">Ladda upp</span>Två tidigare pressmeddelanden</li><li><span class="act a-upp">Ladda upp</span>Fakta om filmen från distributören</li><li><span class="act a-ner">Skriv ner</span>Vad lokalpressen brukar nappa på, som bara finns i ditt huvud</li></ul>
+<p class="sxblir"><strong>Blir på tillfälle 2:</strong> ett projekt i Claude eller ChatGPT, eller en agent i Copilot.</p></div><div class="sx"><p class="sxlvl">Exempel B · ett litet flöde</p><h4>Påminnelsemejl inför premiärer</h4>
+<p class="sxh">Så gör jag i dag</p><ol><li>Kollar i Excel-arket vilka premiärer som är nästa vecka.</li><li>Letar upp vem som ska ha information om vilken film.</li><li>Skriver och skickar mejlen.</li></ol>
+<p class="sxh">Så ser ett bra resultat ut</p><ul><li>Ingen missas.</li><li>Mejlen går ut i tid.</li><li>Jag behöver bara läsa igenom och trycka skicka.</li></ul>
+<p class="sxh">Det AI behöver</p><ul class="sxdata"><li><span class="act a-kop">Koppla</span>Excel-arket med premiärer och kontakter, som ändras ofta</li><li><span class="act a-upp">Ladda upp</span>En mejlmall</li><li><span class="act a-kop">Koppla</span>Mejlen, så att AI kan skapa utkast</li></ul>
+<p class="sxblir"><strong>Blir på tillfälle 2:</strong> en schemalagd uppgift som varje måndag skapar utkast till mejlen. Du skickar själv.</p></div></div></article>
 </section>
 
 <!-- ===================== TILLFÄLLE 2 ===================== -->
@@ -421,62 +440,6 @@ f.addEventListener('load',function(){fit();setTimeout(fit,300)});window.addEvent
 <div class="step"><span class="no">05</span><div><p class="t">Testa och förbättra</p><p class="d">Börja med ett enkelt fall, sedan ett svårare. Justera instruktionen när något blir fel.</p></div></div>
 <div class="note"><strong>Fördel med Copilot:</strong> använder din organisation redan Microsoft 365 stannar materialet i samma miljö som Teams, Outlook, Word och Excel. Din organisations egna riktlinjer gäller ändå, så kolla vad som är okej att ladda upp.</div>
 </div>
-
-<h2 id="organisera"><span class="badge nl"></span>Organisera ditt AI-arbete: projekt eller gemensam kunskapsbank?</h2>
-<p class="lede">Projekt är ett bra sätt att komma igång, och vi använder dem på kursen. Men det långsiktigt hållbara är oftast att <strong>organisera kunskapen snarare än konversationerna</strong>.</p>
-
-<article class="card"><p class="typ">Grunderna</p><h3>Håll ordning på dina chattar</h3>
-<ul class="plain">
-<li><strong>Ge chattar och projekt tydliga namn,</strong> t ex "Ansökan Kulturfonden 2027" i stället för "Ny chatt".</li>
-<li><strong>Använd sökfunktionen</strong> och fäst de chattar du återkommer till.</li>
-</ul></article>
-
-<article class="card"><p class="typ">Projekt</p><h3>Fördelar och begränsningar</h3>
-<div class="grid4">
-<div class="cell"><b>Fördelar</b><span>Samlar chattar, material och instruktioner för ett arbetsområde på ett ställe. Lätt att komma igång, och bra för att hålla isär saker som inte ska blandas, t ex olika kunder.</span></div>
-<div class="cell"><b>Ett tak för hur mycket de rymmer</b><span>Ett projekt rymmer ett begränsat antal filer och en begränsad mängd kunskap.</span></div>
-<div class="cell"><b>Kunskapssilor</b><span>Det som ligger i ett projekt syns inte i ett annat. Samma dokument kan behöva laddas upp i flera projekt, och till slut kan det vara svårt att hålla koll på alla versioner.</span></div>
-<div class="cell"><b>Inlåsning</b><span>Material och instruktioner byggs in i ett visst verktyg. Byter du verktyg, eller vill använda två, får du börja om.</span></div>
-</div></article>
-
-<div class="orgviz" aria-label="Jämförelse mellan projektbaserat och holistiskt AI-arbete">
-<div class="ov">
-<p class="ovh">Projektbaserat AI-arbete</p>
-<p class="ovs">Separata arbetsytor, var och en med egen kopia av materialet</p>
-<div class="ovsilo"><div><b>Projekt A</b><span>ansökan.pdf</span><span>budget.xlsx</span><span>tonalitet.docx</span></div><div><b>Projekt B</b><span>tonalitet.docx</span><span>pressbilder</span><span>publikdata.csv</span></div><div><b>Projekt C</b><span>budget.xlsx</span><span>publikdata.csv</span><span>rapport.pdf</span></div></div>
-<p class="ovf">Samma fil på flera ställen. Uppdateras originalet blir kopiorna gamla.</p>
-</div>
-<div class="ov hol">
-<p class="ovh">Holistiskt AI-arbete</p>
-<p class="ovs">Flera AI-verktyg jobbar mot ett gemensamt kunskapslager som du äger</p>
-<div class="ovtools"><span>Claude</span><span>ChatGPT</span><span>Copilot</span></div>
-<div class="ovarrow" aria-hidden="true">↓ ↓ ↓</div>
-<div class="ovlayer"><b>Din kunskapsbank</b><span>Mappar med dokument, research, instruktioner, mallar och tidigare arbete. En version av varje fil.</span></div>
-<p class="ovf">Varje verktyg använder det det behöver och har behörighet till.</p>
-</div>
-</div>
-
-<article class="card"><p class="typ">Nästa steg</p><h3>När AI jobbar direkt i dina mappar</h3>
-<p>I skrivbordsapparna för både Claude och ChatGPT kan AI arbeta direkt med mappar på din dator, och Microsoft bygger in samma sak i Copilot för Windows. Då slipper du ladda upp filer på nytt varje gång de ändras, och AI kan koppla ihop kunskap från flera arbetsområden. Ge den bara tillgång till de mappar som behövs.</p>
-<p><strong>Tips för ChatGPT:</strong> i skrivbordsappen väljer du <strong>På din dator</strong> via molnikonen under chattrutan i Work. I molnläget går det inte att välja mapp.</p>
-<img src="assets/chatgpt-work-pa-din-dator.png" alt="ChatGPT:s skrivbordsapp i Work: molnikonen under chattrutan öppnar valet Var ska den här chatten köras, med alternativen På din dator och I molnet" style="max-width:560px;width:100%;display:block;margin-top:12px;border:1px solid var(--line);border-radius:10px" loading="lazy"></article>
-
-<article class="card"><p class="typ">Rekommendation</p><h3>Så organiserar du för att hålla över tid</h3>
-<ol class="plain">
-<li><strong>Organisera i första hand kunskapen, inte konversationerna.</strong></li>
-<li><strong>Använd projekt för att hålla isär det som ska vara isär,</strong> t ex olika kunder, inte för att isolera kunskap som skulle må bra av att kopplas ihop.</li>
-<li><strong>Bygg ett gemensamt kunskapslager</strong> med dokument, research, instruktioner, mallar och tidigare arbete, i mappar som olika AI-verktyg kan använda.</li>
-<li><strong>Spara det värdefulla utanför chatten.</strong> Ett bra resultat eller en insikt flyttar du till kunskapsbanken.</li>
-</ol>
-<div class="q"><small>Att ta med sig</small>Äg din kontext själv, i stället för att bygga in den i ett visst AI-verktyg.</div>
-<details style="margin-top:16px"><summary style="cursor:pointer;font-weight:600;font-size:14.5px">För den som vill veta mer</summary>
-<div style="font-size:14px;color:var(--ink2);margin-top:10px">
-<p><strong>Gränser.</strong> I Claude får en fil i ett projekt vara högst 30 MB. När kunskapen blir stor börjar Claude söka i den (RAG) i stället för att läsa allt på en gång. I ChatGPT rymmer ett projekt 5 filer på gratisnivån och 25 på Go och Plus. Gränserna ändras ofta och skiljer sig mellan abonnemang.</p>
-<p><strong>Projektminne.</strong> I Claude har varje projekt ett eget minne. Projektet använder sitt eget minne och ditt allmänna minne, men inte andra projekts. Vill du hålla det helt separat stänger du av "Use account memory" i projektets inställningar. I ChatGPT väljer du när du skapar projektet om det ska ha projektbegränsat minne. Då minns chattarna bara annat i samma projekt, och inget följer med ut.</p>
-<p><strong>Tillfälliga chattar.</strong> Inkognitochatt i Claude och tillfällig chatt i ChatGPT sparas inte i historiken och lägger inte till något i minnet.</p>
-<p><strong>Instruktioner på flera nivåer.</strong> När AI jobbar i dina mappar kan du lägga instruktionsfiler på olika nivåer, t ex en CLAUDE.md för hela verksamheten och en för varje arbetsområde. Då förstår AI både helheten och den enskilda uppgiften. Filåtkomst betyder inte att AI läser allt på en gång: kontextfönster och användningskvoter gäller fortfarande.</p>
-<p>Kontrollera aktuella uppgifter i <a href="https://support.claude.com/en/articles/9517075-what-are-projects" target="_blank" rel="noopener">Claudes hjälpcenter</a> och <a href="https://help.openai.com/en/articles/10169521-projects-in-chatgpt" target="_blank" rel="noopener">ChatGPT:s hjälpcenter</a>. Uppgifterna gäller november 2026.</p>
-</div></details></article>
 
 <h2><span class="badge nl"></span>Mall: Instruera din AI-assistent</h2>
 <p class="lede">Fyll i utifrån din egen verksamhet och det du vill ha hjälp med. En assistent behöver inte vara något som man delegerar en hel arbetsuppgift till. Den kan lika gärna vara något man bygger för att bli bättre på sitt eget jobb.</p>
@@ -727,6 +690,78 @@ Hjälp mig sedan att reflektera kring vilka av exemplen som skulle kunna vara re
 <p>Klicka på länkarna och kolla att källorna finns och säger det AI påstår.</p></article>
 </section>
 
+<!-- ===================== EFTER KURSEN ===================== -->
+<section id="sec-efter" role="tabpanel" hidden>
+<h2><span class="badge nl"></span>Efter kursen · nästa steg</h2>
+<p class="lede">Under kursen bygger du en avgränsad lösning för en uppgift. Här finns det som hjälper dig att ta nästa steg när du vill gå vidare: att organisera kunskapen i din verksamhet och att kartlägga hela arbetsprocesser.</p>
+
+<h2 id="organisera"><span class="badge nl"></span>Organisera ditt AI-arbete: projekt eller gemensam kunskapsbank?</h2>
+<p class="lede">Projekt är ett bra sätt att komma igång, och vi använder dem på kursen. Men det långsiktigt hållbara är oftast att <strong>organisera kunskapen snarare än konversationerna</strong>.</p>
+
+<article class="card"><p class="typ">Grunderna</p><h3>Håll ordning på dina chattar</h3>
+<ul class="plain">
+<li><strong>Ge chattar och projekt tydliga namn,</strong> t ex "Ansökan Kulturfonden 2027" i stället för "Ny chatt".</li>
+<li><strong>Använd sökfunktionen</strong> och fäst de chattar du återkommer till.</li>
+</ul></article>
+
+<article class="card"><p class="typ">Projekt</p><h3>Fördelar och begränsningar</h3>
+<div class="grid4">
+<div class="cell"><b>Fördelar</b><span>Samlar chattar, material och instruktioner för ett arbetsområde på ett ställe. Lätt att komma igång, och bra för att hålla isär saker som inte ska blandas, t ex olika kunder.</span></div>
+<div class="cell"><b>Ett tak för hur mycket de rymmer</b><span>Ett projekt rymmer ett begränsat antal filer och en begränsad mängd kunskap.</span></div>
+<div class="cell"><b>Kunskapssilor</b><span>Det som ligger i ett projekt syns inte i ett annat. Samma dokument kan behöva laddas upp i flera projekt, och till slut kan det vara svårt att hålla koll på alla versioner.</span></div>
+<div class="cell"><b>Inlåsning</b><span>Material och instruktioner byggs in i ett visst verktyg. Byter du verktyg, eller vill använda två, får du börja om.</span></div>
+</div></article>
+
+<div class="orgviz" aria-label="Jämförelse mellan projektbaserat och holistiskt AI-arbete">
+<div class="ov">
+<p class="ovh">Projektbaserat AI-arbete</p>
+<p class="ovs">Separata arbetsytor, var och en med egen kopia av materialet</p>
+<div class="ovsilo"><div><b>Projekt A</b><span>ansökan.pdf</span><span>budget.xlsx</span><span>tonalitet.docx</span></div><div><b>Projekt B</b><span>tonalitet.docx</span><span>pressbilder</span><span>publikdata.csv</span></div><div><b>Projekt C</b><span>budget.xlsx</span><span>publikdata.csv</span><span>rapport.pdf</span></div></div>
+<p class="ovf">Samma fil på flera ställen. Uppdateras originalet blir kopiorna gamla.</p>
+</div>
+<div class="ov hol">
+<p class="ovh">Holistiskt AI-arbete</p>
+<p class="ovs">Flera AI-verktyg jobbar mot ett gemensamt kunskapslager som du äger</p>
+<div class="ovtools"><span>Claude</span><span>ChatGPT</span><span>Copilot</span></div>
+<div class="ovarrow" aria-hidden="true">↓ ↓ ↓</div>
+<div class="ovlayer"><b>Din kunskapsbank</b><span>Mappar med dokument, research, instruktioner, mallar och tidigare arbete. En version av varje fil.</span></div>
+<p class="ovf">Varje verktyg använder det det behöver och har behörighet till.</p>
+</div>
+</div>
+
+<article class="card"><p class="typ">Nästa steg</p><h3>När AI jobbar direkt i dina mappar</h3>
+<p>I skrivbordsapparna för både Claude och ChatGPT kan AI arbeta direkt med mappar på din dator, och Microsoft bygger in samma sak i Copilot för Windows. Då slipper du ladda upp filer på nytt varje gång de ändras, och AI kan koppla ihop kunskap från flera arbetsområden. Ge den bara tillgång till de mappar som behövs.</p>
+<p><strong>Tips för ChatGPT:</strong> i skrivbordsappen väljer du <strong>På din dator</strong> via molnikonen under chattrutan i Work. I molnläget går det inte att välja mapp.</p>
+<img src="assets/chatgpt-work-pa-din-dator.png" alt="ChatGPT:s skrivbordsapp i Work: molnikonen under chattrutan öppnar valet Var ska den här chatten köras, med alternativen På din dator och I molnet" style="max-width:560px;width:100%;display:block;margin-top:12px;border:1px solid var(--line);border-radius:10px" loading="lazy"></article>
+
+<article class="card"><p class="typ">Rekommendation</p><h3>Så organiserar du för att hålla över tid</h3>
+<ol class="plain">
+<li><strong>Organisera i första hand kunskapen, inte konversationerna.</strong></li>
+<li><strong>Använd projekt för att hålla isär det som ska vara isär,</strong> t ex olika kunder, inte för att isolera kunskap som skulle må bra av att kopplas ihop.</li>
+<li><strong>Bygg ett gemensamt kunskapslager</strong> med dokument, research, instruktioner, mallar och tidigare arbete, i mappar som olika AI-verktyg kan använda.</li>
+<li><strong>Spara det värdefulla utanför chatten.</strong> Ett bra resultat eller en insikt flyttar du till kunskapsbanken.</li>
+</ol>
+<div class="q"><small>Att ta med sig</small>Äg din kontext själv, i stället för att bygga in den i ett visst AI-verktyg.</div>
+<details style="margin-top:16px"><summary style="cursor:pointer;font-weight:600;font-size:14.5px">För den som vill veta mer</summary>
+<div style="font-size:14px;color:var(--ink2);margin-top:10px">
+<p><strong>Gränser.</strong> I Claude får en fil i ett projekt vara högst 30 MB. När kunskapen blir stor börjar Claude söka i den (RAG) i stället för att läsa allt på en gång. I ChatGPT rymmer ett projekt 5 filer på gratisnivån och 25 på Go och Plus. Gränserna ändras ofta och skiljer sig mellan abonnemang.</p>
+<p><strong>Projektminne.</strong> I Claude har varje projekt ett eget minne. Projektet använder sitt eget minne och ditt allmänna minne, men inte andra projekts. Vill du hålla det helt separat stänger du av "Use account memory" i projektets inställningar. I ChatGPT väljer du när du skapar projektet om det ska ha projektbegränsat minne. Då minns chattarna bara annat i samma projekt, och inget följer med ut.</p>
+<p><strong>Tillfälliga chattar.</strong> Inkognitochatt i Claude och tillfällig chatt i ChatGPT sparas inte i historiken och lägger inte till något i minnet.</p>
+<p><strong>Instruktioner på flera nivåer.</strong> När AI jobbar i dina mappar kan du lägga instruktionsfiler på olika nivåer, t ex en CLAUDE.md för hela verksamheten och en för varje arbetsområde. Då förstår AI både helheten och den enskilda uppgiften. Filåtkomst betyder inte att AI läser allt på en gång: kontextfönster och användningskvoter gäller fortfarande.</p>
+<p>Kontrollera aktuella uppgifter i <a href="https://support.claude.com/en/articles/9517075-what-are-projects" target="_blank" rel="noopener">Claudes hjälpcenter</a> och <a href="https://help.openai.com/en/articles/10169521-projects-in-chatgpt" target="_blank" rel="noopener">ChatGPT:s hjälpcenter</a>. Uppgifterna gäller november 2026.</p>
+</div></details></article>
+
+<h2><span class="badge nl"></span>Kartlägg en hel arbetsprocess</h2>
+<p class="lede">När du vill gå från en enskild uppgift till ett helt arbetsflöde lönar det sig att först kartlägga processen och sedan datan som används i den. Så här kan det se ut.</p>
+<article class="card"><p class="typ">Exempel</p>
+<iframe id="kartFrame" src="kartlaggning.html" title="Exempel på kartläggning av en arbetsprocess" style="width:100%;height:2000px;border:0;border-radius:10px;display:block" loading="lazy"></iframe>
+<a class="cta ghost" href="kartlaggning.html" target="_blank" rel="noopener">Öppna exemplet i eget fönster</a>
+<script>
+(function(){var f=document.getElementById('kartFrame');function fit(){try{var d=f.contentDocument;if(d&&d.body){f.style.height=d.documentElement.scrollHeight+'px'}}catch(e){}}
+f.addEventListener('load',function(){fit();setTimeout(fit,300)});window.addEventListener('resize',function(){setTimeout(fit,150)});})();
+</script></article>
+</section>
+
 <footer>
 <span><b>We Should Be Friends AB</b></span>
 <span>Kurs framtagen för Media Evolution, hösten 2026. Kursledare <a href="https://pauspling.com" target="_blank" rel="noopener">Paulina Modlitba</a>.</span>
@@ -744,6 +779,7 @@ Hjälp mig sedan att reflektera kring vilka av exemplen som skulle kunna vara re
     if(!panels[id])id='forbered';
     tabs.forEach(function(b){var on=b.dataset.tab===id;b.setAttribute('aria-selected',on);panels[b.dataset.tab].hidden=!on});
     if(push){try{history.replaceState(null,'','#'+id)}catch(e){}}
+    setTimeout(function(){try{window.dispatchEvent(new Event('resize'))}catch(e){}},50);
   }
   tabs.forEach(function(b){b.addEventListener('click',function(){show(b.dataset.tab,true);document.querySelector('.tabs').scrollIntoView({behavior:'smooth'})})});
   document.querySelectorAll('[data-go]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();show(a.dataset.go,true);var t=a.dataset.target&&document.getElementById(a.dataset.target);(t||document.querySelector('.tabs')).scrollIntoView({behavior:'smooth'})})});
