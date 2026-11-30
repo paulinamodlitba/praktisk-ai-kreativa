@@ -8,6 +8,7 @@ Kollektivet Fyrljus är ett litet scenkonstkollektiv i Skåne som turnerade med 
 Filerna
 1. publikdata_turne_2026.csv – sålda biljetter, platser och priser för tolv föreställningar
 2. budget_och_utfall_turne_2026.csv – budget mot utfall för turnén
+   Båda finns också som Excel-filer (.xlsx), för den som använder Copilot.
 3. publikenkat_svar_2026.txt – 24 fritextsvar från publiken
 4. tidigare_ansokan_beviljad_2025.txt – en beviljad ansökan att lära av
 5. riktlinjer_kulturfonden_syd.txt – riktlinjer och bedömningskriterier för en fond
