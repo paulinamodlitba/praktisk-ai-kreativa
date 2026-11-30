@@ -152,6 +152,23 @@ footer a{color:var(--mut)}
 footer b{color:var(--ink2)}
 @media(max-width:640px){.wrap{padding:28px 16px 56px}.card{padding:16px}.tabs button{padding:8px 13px;font-size:14px}td.d{display:none}td.t{width:auto}}
 @media print{.tabs,.copy,.qs li button{display:none!important}section[hidden]{display:block!important}body{background:#fff}}
+.orgviz{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:0 0 14px}
+.ov{background:var(--surf);border:1px solid var(--line);border-radius:13px;padding:18px}
+.ov.hol{border-color:var(--warm)}
+.ovh{font-weight:700;font-size:15px;margin:0}
+.ovs{font-size:13.5px;color:var(--ink2);margin:4px 0 14px}
+.ovsilo{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.ovsilo div{border:1px dashed var(--axis);border-radius:10px;padding:10px;display:flex;flex-direction:column;gap:6px}
+.ovsilo b{font-size:13px}
+.ovsilo span,.ovtools span{font-size:12px;background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:2px 6px}
+.ovtools{display:flex;gap:8px;justify-content:center}
+.ovtools span{font-size:13px;font-weight:600;padding:4px 10px;border-radius:20px}
+.ovarrow{text-align:center;color:var(--warm);font-size:18px;letter-spacing:22px;margin:6px 0}
+.ovlayer{background:var(--warmbg);border:1.5px solid var(--warm);border-radius:10px;padding:12px;display:flex;flex-direction:column;gap:4px}
+.ovlayer b{font-size:14px}
+.ovlayer span{font-size:13px;color:var(--ink2)}
+.ovf{font-size:13px;color:var(--mut);margin:12px 0 0}
+@media(max-width:720px){.orgviz{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -404,6 +421,60 @@ f.addEventListener('load',function(){fit();setTimeout(fit,300)});window.addEvent
 <div class="step"><span class="no">05</span><div><p class="t">Testa och förbättra</p><p class="d">Börja med ett enkelt fall, sedan ett svårare. Justera instruktionen när något blir fel.</p></div></div>
 <div class="note"><strong>Fördel med Copilot:</strong> använder din organisation redan Microsoft 365 stannar materialet i samma miljö som Teams, Outlook, Word och Excel. Din organisations egna riktlinjer gäller ändå, så kolla vad som är okej att ladda upp.</div>
 </div>
+
+<h2><span class="badge nl"></span>Organisera ditt AI-arbete: projekt eller gemensam kunskapsbank?</h2>
+<p class="lede">Projekt är ett bra sätt att komma igång, och vi använder dem på kursen. Men det finns fler sätt att organisera sitt AI-arbete, och det lönar sig att veta när vilket passar. Det långsiktigt hållbara är oftast att <strong>organisera kunskapen snarare än konversationerna</strong>.</p>
+
+<article class="card"><p class="typ">Grunderna</p><h3>Håll ordning på dina chattar</h3>
+<ul class="plain">
+<li><strong>Ge chattar och projekt tydliga namn,</strong> t ex "Ansökan Kulturfonden 2027" i stället för "Ny chatt".</li>
+<li><strong>Använd sökfunktionen</strong> och fäst de chattar du återkommer till.</li>
+<li><strong>Använd en tillfällig chatt för engångsfrågor.</strong> I Claude heter den inkognitochatt (spökikonen), i ChatGPT tillfällig chatt. Den sparas inte i din historik och lägger inte till något i minnet.</li>
+</ul></article>
+
+<article class="card"><p class="typ">Projekt</p><h3>Fördelar och begränsningar</h3>
+<div class="grid4">
+<div class="cell"><b>Fördelar</b><span>Samlar chattar, material och instruktioner för ett arbetsområde på ett ställe. Lätt att komma igång. Bra för att hålla isär saker som inte ska blandas, t ex olika kunder.</span></div>
+<div class="cell"><b>Begränsningar i storlek</b><span>Det finns tak för antal filer, filstorlek och hur mycket kunskap ett projekt rymmer. I Claude får en fil vara högst 30 MB, och när kunskapen blir stor börjar Claude söka i den (RAG) i stället för att läsa allt. I ChatGPT rymmer ett projekt 5 filer på gratisnivån och 25 på Plus.</span></div>
+<div class="cell"><b>Kunskapssilor</b><span>Kunskap som ligger i ett projekt syns inte i ett annat. Samma dokument laddas ofta upp i flera projekt, och när du uppdaterar originalet måste du komma ihåg att ladda upp det igen överallt.</span></div>
+<div class="cell"><b>Inlåsning</b><span>Material, instruktioner och minne byggs in i ett visst verktyg. Byter du verktyg, eller vill använda två, får du börja om.</span></div>
+</div>
+<p style="margin-top:14px"><strong>Projektminne fungerar olika.</strong> I Claude har varje projekt ett eget minne. Projektet använder sitt eget minne och ditt allmänna minne, men inte andra projekts. Vill du hålla det helt separat stänger du av "Use account memory" i projektets inställningar. I ChatGPT väljer du när du skapar projektet om det ska ha projektbegränsat minne. Då minns chattarna bara annat i samma projekt, och inget från projektet följer med ut.</p>
+<p><small style="color:var(--mut)">Gränser och funktioner ändras ofta och skiljer sig mellan abonnemang. Kontrollera alltid i <a href="https://support.claude.com/en/articles/9517075-what-are-projects" target="_blank" rel="noopener">Claudes hjälpcenter</a> och <a href="https://help.openai.com/en/articles/10169521-projects-in-chatgpt" target="_blank" rel="noopener">ChatGPT:s hjälpcenter</a>. Uppgifterna ovan gäller november 2026.</small></p></article>
+
+<div class="orgviz" aria-label="Jämförelse mellan projektbaserat och holistiskt AI-arbete">
+<div class="ov">
+<p class="ovh">Projektbaserat AI-arbete</p>
+<p class="ovs">Separata arbetsytor, var och en med egen kopia av materialet</p>
+<div class="ovsilo"><div><b>Projekt A</b><span>ansökan.pdf</span><span>budget.xlsx</span><span>tonalitet.docx</span></div><div><b>Projekt B</b><span>tonalitet.docx</span><span>pressbilder</span><span>publikdata.csv</span></div><div><b>Projekt C</b><span>budget.xlsx</span><span>publikdata.csv</span><span>rapport.pdf</span></div></div>
+<p class="ovf">Samma fil på flera ställen. Uppdateras originalet blir kopiorna gamla.</p>
+</div>
+<div class="ov hol">
+<p class="ovh">Holistiskt AI-arbete</p>
+<p class="ovs">Flera AI-verktyg jobbar mot ett gemensamt kunskapslager som du äger</p>
+<div class="ovtools"><span>Claude</span><span>ChatGPT</span><span>Copilot</span></div>
+<div class="ovarrow" aria-hidden="true">↓ ↓ ↓</div>
+<div class="ovlayer"><b>Din kunskapsbank</b><span>Mappar med dokument, research, instruktioner, mallar och tidigare arbete. En version av varje fil.</span></div>
+<p class="ovf">Varje verktyg använder det det behöver och har behörighet till.</p>
+</div>
+</div>
+
+<article class="card"><p class="typ">Nästa steg</p><h3>När AI jobbar direkt i dina mappar</h3>
+<ul class="plain">
+<li><strong>AI som jobbar direkt i dina mappar.</strong> Med t ex Claude Code eller Claude i skrivbordsappen kan AI läsa och arbeta med filer och mappar på din dator. Den kan söka över flera arbetsområden och koppla ihop kunskap som annars hade legat i separata projekt.</li>
+<li><strong>Inga omladdningar.</strong> När du uppdaterar ett dokument använder AI den nya versionen direkt.</li>
+<li><strong>Instruktioner på flera nivåer.</strong> Med en genomtänkt mappstruktur och instruktionsfiler, t ex en CLAUDE.md för hela verksamheten och en för varje arbetsområde, förstår AI både helheten och den enskilda uppgiften.</li>
+<li><strong>Men inte obegränsat.</strong> Filåtkomst betyder inte att AI läser allt på en gång. Tänk på behörigheter och säkerhet, och ge bara tillgång till de mappar som behövs. Kontextfönster och användningskvoter gäller fortfarande.</li>
+</ul></article>
+
+<article class="card"><p class="typ">Rekommendation</p><h3>Så organiserar du för att hålla över tid</h3>
+<ol class="plain">
+<li><strong>Organisera i första hand kunskapen, inte konversationerna.</strong></li>
+<li><strong>Använd projekt för att hålla isär det som ska vara isär,</strong> t ex olika kunder, inte för att isolera kunskap som skulle må bra av att kopplas ihop.</li>
+<li><strong>Bygg ett gemensamt kunskapslager</strong> med dokument, research, instruktioner, mallar och tidigare arbete, i mappar som olika AI-verktyg kan använda.</li>
+<li><strong>Spara det värdefulla utanför chatten.</strong> Ett bra resultat eller en insikt flyttar du till kunskapsbanken.</li>
+</ol>
+<div class="q"><small>Att ta med sig</small>Äg din kontext själv, i stället för att bygga in den i ett visst AI-verktyg.</div></article>
 
 <h2><span class="badge nl"></span>Mall: Instruera din AI-assistent</h2>
 <p class="lede">Fyll i utifrån din egen verksamhet och det du vill ha hjälp med. En assistent behöver inte vara något som man delegerar en hel arbetsuppgift till. Den kan lika gärna vara något man bygger för att bli bättre på sitt eget jobb.</p>
