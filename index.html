@@ -310,7 +310,7 @@ img.addEventListener('touchend',function(e){if(sx===null)return;var dx=e.changed
 <ol class="plain">
 <li><strong>Välj din arbetsprocess.</strong> Fundera vidare på kartläggningen från slutet av tillfälle 1: vilka är dina viktigaste arbetsprocesser, och vilken av dem vill du bygga din assistent kring? Välj en.</li>
 <li><strong>Kartlägg och dokumentera processen.</strong> Beskriv så gott du kan hur den går till i dag: vilka steg den har, vem som gör vad, vilka beslut som fattas längs vägen och hur ett riktigt bra resultat ser ut. En lista, några anteckningar eller en enkel skiss räcker. Det här beskriver processen i sig, så du behöver inte samla något material för det.</li>
-<li><strong>Kartlägg datan som används i processen.</strong> Vilken information behövs, och var finns den sparad i dag? T ex i mejlen, på datorn, i Google Drive, Teams eller SharePoint, i kalkylark, i pärmar eller i huvudet på en kollega. Samla det du kan, till exempel tidigare ansökningar, mallar, riktlinjer, rapporter, data och bra exempel, och skriv ner det som bara finns i någons huvud. Ta bara med sådant du får dela med ett AI-verktyg, och kolla din organisations egna riktlinjer. Får du inte använda verkligt material? Be AI ta fram fiktiva exempel som liknar dina. Att stryka namn räcker inte alltid för att anonymisera, eftersom detaljer också kan avslöja vem det handlar om. Du kan också öva med det färdiga <a href="#ovning" data-go="ovning">övningsmaterialet</a>.</li>
+<li><strong>Kartlägg datan som används i processen.</strong> Vilken information behövs, och var finns den sparad i dag? T ex i mejlen, på datorn, i Google Drive, Teams eller SharePoint, i kalkylark, i pärmar eller i huvudet på en kollega. Samla det du kan, till exempel tidigare ansökningar, mallar, riktlinjer, rapporter, data och bra exempel, och skriv ner det som bara finns i någons huvud. Ta bara med sådant du får dela med ett AI-verktyg, och kolla din organisations egna riktlinjer. Får du inte använda verkligt material? Be AI ta fram fiktiva exempel som liknar dina. Att stryka namn räcker inte alltid för att anonymisera, eftersom detaljer också kan avslöja vem det handlar om. Du kan också öva med det färdiga <a href="#ovning" data-go="ovning">övningsmaterialet</a>. Fundera gärna också på hur du kan samla din kunskap på ett ställe som flera AI-verktyg kan använda, se <a href="#bygg" data-go="bygg" data-target="organisera">Organisera ditt AI-arbete</a>.</li>
 <li><strong>Bolla idén</strong> med en kollega eller någon i din bransch om du har möjlighet.</li>
 </ol></article>
 <article class="card mel"><p class="typ">Exempel till hemuppgiften</p>
@@ -422,7 +422,7 @@ f.addEventListener('load',function(){fit();setTimeout(fit,300)});window.addEvent
 <div class="note"><strong>Fördel med Copilot:</strong> använder din organisation redan Microsoft 365 stannar materialet i samma miljö som Teams, Outlook, Word och Excel. Din organisations egna riktlinjer gäller ändå, så kolla vad som är okej att ladda upp.</div>
 </div>
 
-<h2><span class="badge nl"></span>Organisera ditt AI-arbete: projekt eller gemensam kunskapsbank?</h2>
+<h2 id="organisera"><span class="badge nl"></span>Organisera ditt AI-arbete: projekt eller gemensam kunskapsbank?</h2>
 <p class="lede">Projekt är ett bra sätt att komma igång, och vi använder dem på kursen. Men det långsiktigt hållbara är oftast att <strong>organisera kunskapen snarare än konversationerna</strong>.</p>
 
 <article class="card"><p class="typ">Grunderna</p><h3>Håll ordning på dina chattar</h3>
@@ -744,7 +744,7 @@ Hjälp mig sedan att reflektera kring vilka av exemplen som skulle kunna vara re
     if(push){try{history.replaceState(null,'','#'+id)}catch(e){}}
   }
   tabs.forEach(function(b){b.addEventListener('click',function(){show(b.dataset.tab,true);document.querySelector('.tabs').scrollIntoView({behavior:'smooth'})})});
-  document.querySelectorAll('[data-go]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();show(a.dataset.go,true);document.querySelector('.tabs').scrollIntoView({behavior:'smooth'})})});
+  document.querySelectorAll('[data-go]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();show(a.dataset.go,true);var t=a.dataset.target&&document.getElementById(a.dataset.target);(t||document.querySelector('.tabs')).scrollIntoView({behavior:'smooth'})})});
   show((location.hash||'').slice(1),false);
   window.addEventListener('hashchange',function(){show(location.hash.slice(1),false)});
 
