@@ -433,16 +433,16 @@ img.addEventListener('touchend',function(e){if(sx===null)return;var dx=e.changed
 </div>
 <div class="altinfo" data-altinfo="2" hidden>
 <p class="altwhen"><strong>Passar bäst när</strong> materialet redan ligger i mappar på datorn, när du vill använda samma material i flera AI-verktyg, eller när du vill att AI ska spara nya filer direkt i mappen. Det kräver datorappen.</p>
-<div class="altex"><p class="typ">Exempel</p><h4>Slutrapporten</h4><p>En producent har en mapp per produktion med ansökan, budget, avtal och pressklipp. Hon skriver: "Läs mappen och skriv ett utkast till slutrapport till Kulturrådet. Spara det som en Word-fil i mappen." Fler idéer: sammanställa underlag inför ett styrelsemöte, sortera och döpa om bildfiler, göra en översikt över allt som finns i ett projekt.</p></div>
+<div class="altex"><p class="typ">Exempel</p><h4>Slutrapporten</h4><p>En producent har en mapp per produktion med ansökan, budget och publiksiffror, och låter AI skriva slutrapporten direkt därifrån. Testa med <a href="#ovning" data-go="ovning">övningsmaterialet</a>: lägg alla Fyrljus-filer i en mapp och skriv: "Läs mappen och skriv ett utkast till slutrapport till Kulturfonden Syd för turnén med Ljuset vi delar. Följ fondens krav på slutrapport. Spara den som en Word-fil i mappen." Fler idéer: sammanställa underlag inför ett styrelsemöte, sortera och döpa om bildfiler, göra en översikt över allt som finns i ett projekt.</p></div>
 </div>
 <div class="altinfo" data-altinfo="3" hidden>
 <p class="altwhen"><strong>Passar bäst när</strong> flera behöver hitta i samma information, eller när du letar i samma kalkylark eller mappar gång på gång. AI bygger en liten sida eller app av ditt material, och du ändrar den genom att chatta.</p>
-<div class="altex"><p class="typ">Exempel</p><h4>Turnéöversikten</h4><p>Ett scenkonstbolag har turnédatum, spelplatser, kontakter och tekniska krav i ett Excel-ark. AI bygger en sida där teamet filtrerar på månad eller ort och klickar fram kontakt och tekniska krav för varje spelplats. Fler idéer: en sökbar översikt över bidrag och deadlines, en checklista inför premiär som hela teamet bockar av, ett formulär för att samla in uppgifter från konstnärer.</p>
-<div class="prompt"><span class="lab">Prompt att utgå från</span><button class="copy">Kopiera</button><span class="ptxt">Bygg en interaktiv sida utifrån kalkylarket [namn] med turnédatum.
+<div class="altex"><p class="typ">Exempel</p><h4>Turnéöversikten</h4><p>Kollektivet Fyrljus har alla föreställningar från höstens turné i ett kalkylark. AI bygger en sida där teamet filtrerar på ort och veckodag och ser hur fullt det var på varje föreställning. Testa med <em>publikdata_turne_2026.csv</em> i <a href="#ovning" data-go="ovning">övningsmaterialet</a>. Fler idéer: en sökbar översikt över bidrag och deadlines, en checklista inför premiär som hela teamet bockar av, ett formulär för att samla in uppgifter från konstnärer.</p>
+<div class="prompt"><span class="lab">Prompt att utgå från</span><button class="copy">Kopiera</button><span class="ptxt">Bygg en interaktiv sida utifrån publikdata_turne_2026.csv med vår turné hösten 2026.
 
-Visa en lista över alla speldatum, med filter för månad och ort. När jag klickar på ett datum ska spelplatsens kontaktperson och tekniska krav visas.
+Visa alla föreställningar i en lista, med filter för ort och veckodag. Visa beläggningen för varje föreställning som en stapel, och skriv hur du har räknat den. När jag klickar på en föreställning ska scen, datum och kommentar visas.
 
-Använd bara uppgifterna i arket. Skriv tydligt om något saknas.</span></div></div>
+Använd bara uppgifterna i filen.</span></div></div>
 </div>
 <div class="altinfo" data-altinfo="4" hidden>
 <p class="altwhen"><strong>Passar bäst när</strong> samma uppgift ska göras med jämna mellanrum och informationen ligger på flera ställen, t ex i mejl, kalender och kalkylark.</p>
@@ -567,20 +567,20 @@ Var tydlig med vad som kommer från mitt material och vad som är dina egna för
 <p class="lede">Det här exemplet bygger vi live på tillfälle 2. Testa gärna själv med det fiktiva <a href="#ovning" data-go="ovning">övningsmaterialet</a>. Så här gör du, i tre steg.</p>
 <h3 class="exstep"><span>1</span>Klistra in i projektets instruktioner, inte i chatten</h3>
 <p>I Claude klickar du på "Set project instructions". I ChatGPT hittar du instruktionerna under projektets inställningar. Då gäller instruktionen i alla chattar i projektet.</p>
-<div class="prompt"><span class="lab">Instruktioner att klistra in i projektet</span><button class="copy">Kopiera</button><span class="ptxt">Du är min ansökningsassistent. Jag är frilansande producent inom scenkonst och söker projektstöd från kulturfonder och regioner.
+<div class="prompt"><span class="lab">Instruktioner att klistra in i projektet</span><button class="copy">Kopiera</button><span class="ptxt">Du är min ansökningsassistent. Jag är producent i ett scenkonstkollektiv och söker projektstöd från kulturfonder och regioner.
 
 När jag beskriver ett nytt projekt ska du:
-1) läsa mina tidigare beviljade ansökningar och mitt CV i projektet,
+1) läsa våra tidigare beviljade ansökningar i projektet,
 2) läsa finansiärens riktlinjer och bedömningskriterier,
 3) skriva ett första utkast som följer finansiärens rubriker och teckenbegränsningar,
 4) lista vad som saknas för att ansökan ska bli stark.
 
-Skriv i min ton, så som den låter i de tidigare ansökningarna. Hitta aldrig på siffror, namn på samarbetspartners eller referenser. Markera i stället med [FYLL I]. Fråga i stället för att gissa om något är oklart.</span></div>
+Skriv i vår ton, så som den låter i de tidigare ansökningarna. Hitta aldrig på siffror, namn på samarbetspartners eller referenser. Markera i stället med [FYLL I]. Fråga i stället för att gissa om något är oklart.</span></div>
 <h3 class="exstep"><span>2</span>Ladda upp filerna i projektet</h3>
-<p>Tidigare beviljade ansökningar, ditt CV och finansiärens riktlinjer och bedömningskriterier.</p>
+<p>Från övningsmaterialet: <em>tidigare_ansokan_beviljad_2025.txt</em>, <em>riktlinjer_kulturfonden_syd.txt</em> och <em>anteckningar_nytt_projekt_havet_minns.txt</em>. Bygger du med eget material laddar du upp dina tidigare beviljade ansökningar och finansiärens riktlinjer.</p>
 <h3 class="exstep"><span>3</span>Starta en chatt i projektet och beskriv ditt nya projekt</h3>
 <p>Nu behöver du bara skriva själva uppdraget. Assistenten kan redan resten.</p>
-<div class="prompt"><span class="lab">Första meddelandet i chatten</span><button class="copy">Kopiera</button><span class="ptxt">Nytt projekt: en dansföreställning för unga i Malmö hösten 2027. Jag söker från Region Skåne. Skriv ett första utkast.</span></div>
+<div class="prompt"><span class="lab">Första meddelandet i chatten</span><button class="copy">Kopiera</button><span class="ptxt">Nytt projekt: Havet minns. Anteckningarna från planeringsmötet finns i projektet. Vi söker från Kulturfonden Syd. Skriv ett första utkast.</span></div>
 <div class="note"><strong>Jobbar du i en mapp på datorn?</strong> Byt "i projektet" mot "i mappen" och spara instruktionen som <em>instruktioner.md</em> i mappen.</div>
 
 <h2><span class="badge nl"></span>Frågor att testa</h2>
@@ -740,11 +740,11 @@ Format: en tabell med kolumnerna Månad, Aktivitet, Ansvarig och Beroenden.</spa
 <div class="prompt"><span class="lab">Följdprompt, i samma chatt</span><button class="copy">Kopiera</button><span class="ptxt">Vilka öppna frågor och risker i anteckningarna behöver vi lösa först? Ordna dem efter hur bråttom de är. Visa sedan hur planen ser ut om vi inte får pengar från Kulturfonden Syd.</span></div></article>
 
 <article class="card ex"><p class="typ">Övning 7 · bygg en assistent</p><h3>Fyrljus kommunikationsassistent</h3>
-<p>Ladda upp filerna nedan i ett Project (Claude), ett Project eller en GPT (ChatGPT) eller en agent (Copilot), och lägg in instruktionen nedan. Testa sedan med uppgifterna från övning 2 och 3. Se <a href="#bygg" data-go="bygg">Bygg din AI-lösning</a> för steg för steg.</p>
+<p>Skapa ett projekt i Claude, ChatGPT eller Copilot (eller en agent i Copilot). Ladda upp filerna nedan och klistra in instruktionen i projektets instruktioner. Testa sedan med uppgifterna från övning 3, t ex pressmeddelandet och Instagram-inläggen. Se <a href="#bygg" data-go="bygg">Bygg din AI-lösning</a> för steg för steg.</p>
 <div class="up"><span class="lab">Ladda upp:</span><span class="chip">tonalitet_och_tidigare_pressmeddelande.txt</span><span class="chip">anteckningar_nytt_projekt_havet_minns.txt</span><span class="chip">publikenkat_svar_2026.txt</span></div>
 <div class="prompt"><span class="lab">Instruktion att kopiera</span><button class="copy">Kopiera</button><span class="ptxt">Du hjälper Kollektivet Fyrljus, ett litet scenkonstkollektiv i Skåne, med kommunikation: pressmeddelanden, inlägg i sociala medier, nyhetsbrev och mejl till samarbetspartner.
 
-Använd alltid tonalitetsguiden och det tidigare pressmeddelandet i kunskapsbanken. Hämta fakta om projekten ur mötesanteckningarna, och publikens egna ord ur publikenkäten.
+Använd alltid tonalitetsguiden och det tidigare pressmeddelandet i projektet. Hämta fakta om projekten ur mötesanteckningarna, och publikens egna ord ur publikenkäten.
 
 Så vill vi arbeta: fråga vem texten är till och vad den ska åstadkomma innan du skriver, om det inte framgår. Ge gärna två versioner med olika ton.
 
