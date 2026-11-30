@@ -194,6 +194,7 @@ footer b{color:var(--ink2)}
 .altinfo{margin-bottom:16px}.altwhen{margin:0 0 10px}
 .altex{border:1px solid var(--line);border-radius:12px;padding:14px 16px;background:var(--surf)}.altex h4{margin:2px 0 6px;font-size:16px}.altex p{margin:0 0 8px}.altex .prompt{margin-top:10px}
 .exstep{display:flex;align-items:center;gap:10px;font-size:16px;margin:20px 0 6px}.exstep span{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--ink);color:var(--bg);font-size:13px;flex:none}
+.altown{margin:14px 0 0;padding-top:12px;border-top:1px dashed var(--line)}
 </style>
 </head>
 <body>
@@ -420,7 +421,7 @@ img.addEventListener('touchend',function(e){if(sx===null)return;var dx=e.changed
 </tbody></table></div>
 
 <h2 id="guide"><span class="badge nl"></span>Bygg din AI-lösning, steg för steg</h2>
-<p class="lede">Samma princip gäller hela vägen: en <strong>instruktion</strong> som beskriver uppdraget, ditt eget <strong>material</strong> och <strong>exempel</strong> på hur ett bra resultat ser ut. Det finns fyra sätt att bygga. Alt 1 och 2 är två sätt att samla ditt material. Alt 3 och 4 bygger vidare på materialet, var det än ligger. Välj det som passar din uppgift, och välj sedan ditt verktyg. Har du inte byggt något förut börjar du med alternativ 1.</p>
+<p class="lede">Samma princip gäller hela vägen: en <strong>instruktion</strong> som beskriver uppdraget, ditt eget <strong>material</strong> och <strong>exempel</strong> på hur ett bra resultat ser ut. Det finns fyra sätt att bygga. Alt 1 och 2 är två sätt att samla ditt material. Alt 3 och 4 bygger vidare på materialet, var det än ligger. Välj det som passar din uppgift, och välj sedan ditt verktyg. Exemplen är inspiration. Det du bygger utgår från din egen uppgift. Har du inte byggt något förut börjar du med alternativ 1.</p>
 <div class="alttabs" role="group" aria-label="Välj alternativ" id="altSeg">
 <button data-alt="1" aria-pressed="true"><span>Alt 1</span>Jobba med projekt</button>
 <button data-alt="2" aria-pressed="false"><span>Alt 2</span>Jobba i en mapp på datorn</button>
@@ -429,25 +430,25 @@ img.addEventListener('touchend',function(e){if(sx===null)return;var dx=e.changed
 </div>
 <div class="altinfo" data-altinfo="1">
 <p class="altwhen"><strong>Passar bäst när</strong> du gör liknande texter eller bedömningar om och om igen och vill att AI ska kunna ditt material, din ton och dina regler. Du chattar med den, och den vet redan vad du jobbar med.</p>
-<div class="altex"><p class="typ">Exempel</p><h4>Ansökningsassistenten</h4><p>En producent laddar upp tidigare beviljade ansökningar, finansiärens riktlinjer och projektbeskrivningen. Sedan skriver hon: "Skriv ett utkast till avsnittet om målgrupp." Assistenten frågar efter det som saknas och skriver i hennes stil. Hela exemplet finns <a href="#bygg" data-go="bygg" data-target="ex-ansokan">längre ner</a>. Fler idéer: pressutskick, programtexter, svar på vanliga frågor från publik eller sökande.</p></div>
+<div class="altex"><p class="typ">Exempel att inspireras av</p><h4>Ansökningsassistenten</h4><p>En producent laddar upp tidigare beviljade ansökningar, finansiärens riktlinjer och projektbeskrivningen. Sedan skriver hon: "Skriv ett utkast till avsnittet om målgrupp." Assistenten frågar efter det som saknas och skriver i hennes stil. Hela exemplet finns <a href="#bygg" data-go="bygg" data-target="ex-ansokan">längre ner</a>. Fler idéer: pressutskick, programtexter, svar på vanliga frågor från publik eller sökande.</p><p class="altown"><strong>Bygg något eget</strong> utifrån uppgiften du valde i hemuppgiften. Vill du testa först kan du använda övningsmaterialet.</p></div>
 </div>
 <div class="altinfo" data-altinfo="2" hidden>
 <p class="altwhen"><strong>Passar bäst när</strong> materialet redan ligger i mappar på datorn, när du vill använda samma material i flera AI-verktyg, eller när du vill att AI ska spara nya filer direkt i mappen. Det kräver datorappen.</p>
-<div class="altex"><p class="typ">Exempel</p><h4>Slutrapporten</h4><p>En producent har en mapp per produktion med ansökan, budget och publiksiffror, och låter AI skriva slutrapporten direkt därifrån. Testa med <a href="#ovning" data-go="ovning">övningsmaterialet</a>: lägg alla Fyrljus-filer i en mapp och skriv: "Läs mappen och skriv ett utkast till slutrapport till Kulturfonden Syd för turnén med Ljuset vi delar. Följ fondens krav på slutrapport. Spara den som en Word-fil i mappen." Fler idéer: sammanställa underlag inför ett styrelsemöte, sortera och döpa om bildfiler, göra en översikt över allt som finns i ett projekt.</p></div>
+<div class="altex"><p class="typ">Exempel att inspireras av</p><h4>Slutrapporten</h4><p>En producent har en mapp per produktion med ansökan, budget och publiksiffror, och låter AI skriva slutrapporten direkt därifrån. Testa med <a href="#ovning" data-go="ovning">övningsmaterialet</a>: lägg alla Fyrljus-filer i en mapp och skriv: "Läs mappen och skriv ett utkast till slutrapport till Kulturfonden Syd för turnén med Ljuset vi delar. Följ fondens krav på slutrapport. Spara den som en Word-fil i mappen." Fler idéer: sammanställa underlag inför ett styrelsemöte, sortera och döpa om bildfiler, göra en översikt över allt som finns i ett projekt.</p><p class="altown"><strong>Bygg något eget</strong> utifrån uppgiften du valde i hemuppgiften. Vill du testa först kan du använda övningsmaterialet.</p></div>
 </div>
 <div class="altinfo" data-altinfo="3" hidden>
 <p class="altwhen"><strong>Passar bäst när</strong> flera behöver hitta i samma information, eller när du letar i samma kalkylark eller mappar gång på gång. AI bygger en liten app av ditt material, t ex en översikt, en checklista eller ett formulär, och du ändrar den genom att chatta.</p>
-<div class="altex"><p class="typ">Exempel</p><h4>Turnéöversikten</h4><p>Kollektivet Fyrljus har alla föreställningar från höstens turné i ett kalkylark. AI bygger en sida där teamet filtrerar på ort och veckodag och ser hur fullt det var på varje föreställning. Testa med <em>publikdata_turne_2026</em> i <a href="#ovning" data-go="ovning">övningsmaterialet</a>. Fler idéer: en sökbar översikt över bidrag och deadlines, en checklista inför premiär som hela teamet bockar av, ett formulär för att samla in uppgifter från konstnärer.</p>
-<div class="prompt"><span class="lab">Prompt att utgå från</span><button class="copy">Kopiera</button><span class="ptxt">Bygg en interaktiv sida utifrån filen publikdata_turne_2026 med vår turné hösten 2026.
+<div class="altex"><p class="typ">Exempel att inspireras av</p><h4>Turnéöversikten</h4><p>Kollektivet Fyrljus har alla föreställningar från höstens turné i ett kalkylark. AI bygger en sida där teamet filtrerar på ort och veckodag och ser hur fullt det var på varje föreställning. Testa med <em>publikdata_turne_2026</em> i <a href="#ovning" data-go="ovning">övningsmaterialet</a>. Fler idéer: en sökbar översikt över bidrag och deadlines, en checklista inför premiär som hela teamet bockar av, ett formulär för att samla in uppgifter från konstnärer.</p>
+<div class="prompt"><span class="lab">Exempelprompt: byt ut mot din egen uppgift</span><button class="copy">Kopiera</button><span class="ptxt">Bygg en interaktiv sida utifrån filen publikdata_turne_2026 med vår turné hösten 2026.
 
 Visa alla föreställningar i en lista, med filter för ort och veckodag. Visa beläggningen för varje föreställning som en stapel, och skriv hur du har räknat den. När jag klickar på en föreställning ska scen, datum och kommentar visas.
 
-Använd bara uppgifterna i filen.</span></div></div>
+Använd bara uppgifterna i filen.</span></div><p class="altown"><strong>Bygg något eget</strong> utifrån uppgiften du valde i hemuppgiften. Vill du testa först kan du använda övningsmaterialet.</p></div>
 </div>
 <div class="altinfo" data-altinfo="4" hidden>
 <p class="altwhen"><strong>Passar bäst när</strong> samma uppgift ska göras med jämna mellanrum och informationen ligger på flera ställen, t ex i mejl, kalender och kalkylark.</p>
-<div class="altex"><p class="typ">Exempel</p><h4>Måndagsbrevet</h4><p>Varje måndag kl 8 hämtar AI veckans premiärer från kalkylarket och skriver utkast till påminnelsemejl till varje filmare. Du läser igenom och skickar själv. Det är exempel B i hemuppgiften. Fler idéer: en veckosammanfattning av nya utlysningar, påminnelser om deadlines, en sammanställning av pressbevakning.</p>
-<div class="prompt"><span class="lab">Prompt att utgå från</span><button class="copy">Kopiera</button><span class="ptxt">Läs Excel-arket [namn eller länk] med premiärer och kontakter.
+<div class="altex"><p class="typ">Exempel att inspireras av</p><h4>Måndagsbrevet</h4><p>Varje måndag kl 8 hämtar AI veckans premiärer från kalkylarket och skriver utkast till påminnelsemejl till varje filmare. Du läser igenom och skickar själv. Det är exempel B i hemuppgiften. Fler idéer: en veckosammanfattning av nya utlysningar, påminnelser om deadlines, en sammanställning av pressbevakning.</p>
+<div class="prompt"><span class="lab">Exempelprompt: byt ut mot din egen uppgift</span><button class="copy">Kopiera</button><span class="ptxt">Läs Excel-arket [namn eller länk] med premiärer och kontakter.
 
 1. Hitta alla premiärer de kommande sju dagarna.
 2. Ta reda på vem som ska ha information om varje film.
@@ -457,7 +458,7 @@ Skicka ingenting. Visa utkasten i en lista så att jag kan läsa igenom dem. Om 
 
 Mejlmall:
 [klistra in din mall]</span></div>
-<div class="note"><strong>Låt AI skapa utkast, inte skicka.</strong> Du läser igenom och skickar själv. Det är tryggare, och det är du som står för det som går ut.</div></div>
+<div class="note"><strong>Låt AI skapa utkast, inte skicka.</strong> Du läser igenom och skickar själv. Det är tryggare, och det är du som står för det som går ut.</div><p class="altown"><strong>Bygg något eget</strong> utifrån uppgiften du valde i hemuppgiften. Vill du testa först kan du använda övningsmaterialet.</p></div>
 </div>
 <div class="seg" role="group" aria-label="Välj verktyg" id="toolSeg">
 <button data-tool="claude" aria-pressed="true">Claude</button>
