@@ -193,6 +193,7 @@ footer b{color:var(--ink2)}
 .altex .typ{font-size:11.5px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--ink2);margin:0}
 .altinfo{margin-bottom:16px}.altwhen{margin:0 0 10px}
 .altex{border:1px solid var(--line);border-radius:12px;padding:14px 16px;background:var(--surf)}.altex h4{margin:2px 0 6px;font-size:16px}.altex p{margin:0 0 8px}.altex .prompt{margin-top:10px}
+.exstep{display:flex;align-items:center;gap:10px;font-size:16px;margin:20px 0 6px}.exstep span{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--ink);color:var(--bg);font-size:13px;flex:none}
 </style>
 </head>
 <body>
@@ -465,9 +466,9 @@ Mejlmall:
 </div>
 <div class="steps" data-alt="1" data-panel="claude" hidden>
 <div class="step"><span class="no">01</span><div><p class="t">Öppna Claude</p><p class="d">Logga in på <a href="https://claude.ai" target="_blank" rel="noopener">claude.ai</a> eller i Claude-appen med ditt Pro-konto.</p></div></div>
-<div class="step"><span class="no">02</span><div><p class="t">Skapa ett Project</p><p class="d">Klicka på "Projects" i vänstermenyn och sedan "Create project". Döp det efter din assistent, t ex "Ansökningsassistenten".</p></div></div>
-<div class="step"><span class="no">03</span><div><p class="t">Fyll kunskapsbanken</p><p class="d">Lägg till dina dokument under projektets kunskap (project knowledge): tidigare exempel, mallar, riktlinjer.</p></div></div>
-<div class="step"><span class="no">04</span><div><p class="t">Skriv instruktionerna</p><p class="d">Klicka på "Set project instructions" och klistra in din instruktion. Utgå från mallen nedan.</p></div></div>
+<div class="step"><span class="no">02</span><div><p class="t">Skapa ett Project</p><p class="d">Klicka på "Projects" i vänstermenyn och sedan "+ New Project" uppe till höger. Döp det efter din assistent, t ex "Ansökningsassistenten".</p></div></div>
+<div class="step"><span class="no">03</span><div><p class="t">Ladda upp underlag</p><p class="d">Klicka på "+" i projektet och ladda upp dina dokument: tidigare exempel, mallar, riktlinjer.</p></div></div>
+<div class="step"><span class="no">04</span><div><p class="t">Skriv instruktionerna</p><p class="d">Klicka på "Set project instructions", klistra in din instruktion och klicka på "Save instructions". Utgå från mallen och exemplet nedan. Instruktionen ska in här, inte i chatten.</p></div></div>
 <div class="step"><span class="no">05</span><div><p class="t">Testa och förbättra</p><p class="d">Varje ny chatt i projektet har tillgång till instruktionen och dokumenten. Testa med ett enkelt fall, sedan ett svårare. Justera instruktionen när något blir fel. <strong>Minimikrav:</strong> testa med ett vanligt fall och ett fall där en viktig uppgift saknas. Frågar AI efter det som saknas, eller fyller den i själv?</p></div></div>
 </div>
 <div class="steps" data-alt="1" data-panel="chatgpt" hidden>
@@ -541,7 +542,7 @@ Mejlmall:
 </div>
 
 <h2><span class="badge nl"></span>Mall: Instruera din AI-assistent</h2>
-<p class="lede">Fyll i utifrån din egen verksamhet och det du vill ha hjälp med. En assistent behöver inte vara något som man delegerar en hel arbetsuppgift till. Den kan lika gärna vara något man bygger för att bli bättre på sitt eget jobb.</p>
+<p class="lede">Fyll i utifrån din egen verksamhet och det du vill ha hjälp med, och klistra sedan in texten i projektets instruktioner, precis som i exemplet nedan. En assistent behöver inte vara något som man delegerar en hel arbetsuppgift till. Den kan lika gärna vara något man bygger för att bli bättre på sitt eget jobb.</p>
 <div class="prompt"><span class="lab">Mall</span><button class="copy">Kopiera</button><span class="ptxt">Om mig och min verksamhet:
 [din roll, var du jobbar och vilka du jobbar för]
 
@@ -549,7 +550,7 @@ Vad jag vill ha hjälp med:
 [uppgiften, t ex första utkast till ansökningar, research inför nya projekt eller ett bollplank för idéer]
 
 Vad assistenten behöver veta:
-[vilka dokument som finns i kunskapsbanken och vad de visar]
+[vilka dokument som finns i projektet och vad de visar]
 
 Så vill jag att vi arbetar tillsammans:
 [t ex ställ frågor först, ge tre alternativ, utmana mina antaganden eller skriv ett utkast som jag bearbetar]
@@ -563,16 +564,24 @@ Det här får assistenten inte göra:
 Var tydlig med vad som kommer från mitt material och vad som är dina egna förslag eller antaganden. Hänvisa till källan när det är viktigt. Säg till om information saknas eller är motstridig. Fråga hellre än att gissa.</span></div>
 
 <h2 id="ex-ansokan"><span class="badge nl"></span>Exempel: Ansökningsassistenten</h2>
-<p class="lede">Det här exemplet bygger vi live på tillfälle 2. Testa gärna själv med det fiktiva <a href="#ovning" data-go="ovning">övningsmaterialet</a>.</p>
-<div class="prompt"><span class="lab">Instruktion att kopiera</span><button class="copy">Kopiera</button><span class="ptxt">Du är min ansökningsassistent. Jag är frilansande producent inom scenkonst och söker projektstöd från kulturfonder och regioner.
+<p class="lede">Det här exemplet bygger vi live på tillfälle 2. Testa gärna själv med det fiktiva <a href="#ovning" data-go="ovning">övningsmaterialet</a>. Så här gör du, i tre steg.</p>
+<h3 class="exstep"><span>1</span>Klistra in i projektets instruktioner, inte i chatten</h3>
+<p>I Claude klickar du på "Set project instructions". I ChatGPT hittar du instruktionerna under projektets inställningar. Då gäller instruktionen i alla chattar i projektet.</p>
+<div class="prompt"><span class="lab">Instruktioner att klistra in i projektet</span><button class="copy">Kopiera</button><span class="ptxt">Du är min ansökningsassistent. Jag är frilansande producent inom scenkonst och söker projektstöd från kulturfonder och regioner.
 
 När jag beskriver ett nytt projekt ska du:
-1) läsa mina tidigare beviljade ansökningar och mitt CV i kunskapsbanken,
+1) läsa mina tidigare beviljade ansökningar och mitt CV i projektet,
 2) läsa finansiärens riktlinjer och bedömningskriterier,
 3) skriva ett första utkast som följer finansiärens rubriker och teckenbegränsningar,
 4) lista vad som saknas för att ansökan ska bli stark.
 
 Skriv i min ton, så som den låter i de tidigare ansökningarna. Hitta aldrig på siffror, namn på samarbetspartners eller referenser. Markera i stället med [FYLL I]. Fråga i stället för att gissa om något är oklart.</span></div>
+<h3 class="exstep"><span>2</span>Ladda upp filerna i projektet</h3>
+<p>Tidigare beviljade ansökningar, ditt CV och finansiärens riktlinjer och bedömningskriterier.</p>
+<h3 class="exstep"><span>3</span>Starta en chatt i projektet och beskriv ditt nya projekt</h3>
+<p>Nu behöver du bara skriva själva uppdraget. Assistenten kan redan resten.</p>
+<div class="prompt"><span class="lab">Första meddelandet i chatten</span><button class="copy">Kopiera</button><span class="ptxt">Nytt projekt: en dansföreställning för unga i Malmö hösten 2027. Jag söker från Region Skåne. Skriv ett första utkast.</span></div>
+<div class="note"><strong>Jobbar du i en mapp på datorn?</strong> Byt "i projektet" mot "i mappen" och spara instruktionen som <em>instruktioner.md</em> i mappen.</div>
 
 <h2><span class="badge nl"></span>Frågor att testa</h2>
 <p class="lede">Börja enkelt och bygg vidare. Byt ut detaljerna mot din egen verksamhet.</p>
