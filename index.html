@@ -184,6 +184,8 @@ footer b{color:var(--ink2)}
 @media(max-width:720px){.sxgrid{grid-template-columns:1fr}}
 .flodehead{max-width:none;margin:18px 0 6px;padding-top:14px;border-top:1px dashed var(--axis);font-size:13.5px;color:var(--ink2)}
 .flodehead span{font-weight:700;color:var(--nl)}
+.quick{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0 4px}.quick .cta{margin-top:0}
+.minicta{display:inline-block;margin-left:8px;font-size:12.5px;font-weight:600;padding:3px 9px;border-radius:8px;background:var(--ink);color:var(--bg);text-decoration:none;white-space:nowrap}
 </style>
 </head>
 <body>
@@ -198,19 +200,20 @@ footer b{color:var(--ink2)}
 <p class="sub" style="margin-top:12px">Under första träffen kommer vi att titta på konkreta exempel, testa olika sätt att använda AI och tillsammans fundera på var AI skulle kunna göra störst nytta i just din vardag.</p>
 <p class="sub" style="margin-top:12px">Till andra träffen tar du med dig material från din egen verksamhet. Då ska vi bygga och testa egna AI-lösningar som förhoppningsvis blir användbara även efter kursen.</p>
 <p class="sub" style="margin-top:12px">Vi kommer också att lära oss mycket av varandra. Ni har väldigt olika erfarenheter och kompetenser, vilket jag ser som en stor tillgång! /Paulina</p>
+<div class="quick"><a class="cta" href="#mellan" data-go="mellan" data-target="hemuppgift">Gör hemuppgiften inför 9 december</a><a class="cta ghost" href="#mellan" data-go="mellan" data-target="zoomkort">Frågestund på Zoom 4 december kl 10–11</a></div>
 <div class="meta"><span><b>27 nov</b> och <b>9 dec</b>, kl 09.00–12.30</span><span>Media Evolution, Stora Varvsgatan 6A, Malmö</span><span>Kaffe från 08.30</span></div>
 <div class="tiles">
 <div class="tile"><p class="lab">Fysiska träffar</p><p class="val">2 <small>halvdagar</small></p><p class="dl">Samma grupp båda gångerna</p></div>
 <div class="tile"><p class="lab">Digital handledning</p><p class="val txt">Fre 4 dec<br>kl 10–11</p><p class="dl">Öppen frågestund på Zoom</p></div>
 <div class="tile"><p class="lab">Verktyg</p><p class="val">3 <small>att välja mellan</small></p><p class="dl">Claude, ChatGPT eller Copilot</p></div>
-<div class="tile"><p class="lab">Det du går hem med</p><p class="val">1 <small>egen AI-lösning</small></p><p class="dl">Byggd av ditt eget material</p></div>
+<div class="tile"><p class="lab">Det du går hem med</p><p class="val">1 <small>första version</small></p><p class="dl">Av din AI-lösning, testad av dig och en kurskamrat</p></div>
 </div>
 </header>
 
 <nav class="tabs" role="tablist" aria-label="Kursens delar">
-<button role="tab" data-tab="forbered" aria-selected="true">Förbered dig</button>
+<button role="tab" data-tab="forbered" aria-selected="false">Förbered dig</button>
 <button role="tab" data-tab="t1" aria-selected="false">Tillfälle 1 <span class="n">27/11</span></button>
-<button role="tab" data-tab="mellan" aria-selected="false">Mellan tillfällena</button>
+<button role="tab" data-tab="mellan" aria-selected="true">Mellan tillfällena</button>
 <button role="tab" data-tab="t2" aria-selected="false">Tillfälle 2 <span class="n">9/12</span></button>
 <button role="tab" data-tab="bygg" aria-selected="false">Bygg din AI-lösning</button>
 <button role="tab" data-tab="ovning" aria-selected="false">Övningsmaterial</button>
@@ -223,7 +226,7 @@ footer b{color:var(--ink2)}
 <p class="lede">Ett "måste" och några saker som gör första tillfället smidigare. Bocka av allt eftersom, sajten minns det i din webbläsare.</p>
 <div class="check" id="check">
 <label class="ci"><input type="checkbox" data-k="verktyg"><div><p class="t">Skaffa ett AI-verktyg med betalkonto <span class="must">Måste</span></p><p class="d">Välj ett av Claude, ChatGPT eller Microsoft Copilot och skaffa den lägsta betalnivån, t ex Claude Pro eller ChatGPT Plus (ca 250 kr i månaden). En del funktioner finns gratis, men med betalkonto slår du inte i taket när vi jobbar intensivt, och du kan säga upp det efter kursen. Har din arbetsplats Copilot eller ett företagskonto funkar det utmärkt. Kolla gärna med IT om du kan skapa egna agenter, det varierar mellan licenser.</p></div></label>
-<label class="ci"><input type="checkbox" data-k="logga"><div><p class="t">Logga in en gång i förväg</p><p class="d">Då vet du att kontot och betalningen fungerar. Ladda gärna ner appen till datorn: <a href="https://claude.ai/download" target="_blank" rel="noopener">Claude</a>, <a href="https://chatgpt.com/download" target="_blank" rel="noopener">ChatGPT</a> eller <a href="https://copilot.microsoft.com" target="_blank" rel="noopener">Copilot</a>.</p></div></label>
+<label class="ci"><input type="checkbox" data-k="logga"><div><p class="t">Logga in en gång i förväg</p><p class="d">Då vet du att kontot och betalningen fungerar. Allt vi gör på kursen fungerar i webbläsaren. Datorappen behövs först när du vill att AI ska jobba direkt i mappar på din dator. Du hittar den här: <a href="https://claude.ai/download" target="_blank" rel="noopener">Claude</a>, <a href="https://chatgpt.com/download" target="_blank" rel="noopener">ChatGPT</a> eller <a href="https://copilot.microsoft.com" target="_blank" rel="noopener">Copilot</a>.</p></div></label>
 <label class="ci"><input type="checkbox" data-k="uppgift"><div><p class="t">Fundera gärna på din vardag</p><p class="d">Vad vill du lägga mindre tid på? Vad vill du bli bättre på? Vad skulle du vilja kunna göra som du inte kan i dag? Inget krav, vi kartlägger och väljer uppgift tillsammans på plats.</p></div></label>
 <label class="ci"><input type="checkbox" data-k="dator"><div><p class="t">Ta med laptop och laddare</p><p class="d">Mac eller Windows går lika bra.</p></div></label>
 </div>
@@ -319,10 +322,11 @@ img.addEventListener('touchend',function(e){if(sx===null)return;var dx=e.changed
 <section id="sec-mellan" role="tabpanel" hidden>
 <h2><span class="badge tv"></span>Mellan tillfällena · 28 nov till 8 dec</h2>
 <p class="lede">Ju bättre material du har med dig 9 december, desto bättre blir din AI-lösning. <strong>Det här är hemuppgiften.</strong></p>
-<article class="card mel"><p class="typ">Digital handledning <span>fredag 4 december kl 10–11</span></p><h3>Öppen frågestund på Zoom</h3>
+<article class="card mel" id="zoomkort"><p class="typ">Digital handledning <span>fredag 4 december kl 10–11</span></p><h3>Öppen frågestund på Zoom</h3>
 <p>Hoppa in när du vill under timmen och ställ dina frågor. Har du kört fast, vill ha feedback på din idé eller undrar hur du strukturerar ditt material? Det här är rätt tillfälle.</p>
 <a class="cta" href="https://us06web.zoom.us/j/86462598758?pwd=lYWbyGnZUxFvzblBUTQpGZijhZC8iu.1" target="_blank" rel="noopener" id="zoom">Gå med i Zoom-mötet</a></article>
-<article class="card mel"><p class="typ">Hemuppgift</p><h3>Din uppgift till nästa gång</h3>
+<article class="card mel" id="hemuppgift"><p class="typ">Hemuppgift</p><h3>Din uppgift till nästa gång</h3>
+<p><strong>Till den 9 december räcker det att du har valt en återkommande uppgift, skrivit några rader om hur du gör den i dag och valt ett par underlag som AI får använda.</strong> Du kan också använda <a href="#ovning" data-go="ovning">övningsmaterialet</a> om Fyrljus.</p>
 <ol class="plain">
 <li><strong>Välj din uppgift.</strong> Utgå från det du skissade på arbetsbladet. Välj något som återkommer, tar tid eller som du gärna skjuter upp. Hellre litet och konkret än stort.</li>
 <li><strong>Så gör du i dag.</strong> Beskriv uppgiften i några steg och hur ett riktigt bra resultat ser ut. En lista räcker.</li>
@@ -354,7 +358,7 @@ img.addEventListener('touchend',function(e){if(sx===null)return;var dx=e.changed
 <tbody>
 <tr><td class="t">08.30–09.00</td><td>Kaffe och förberedelser</td><td class="d">30 min</td></tr>
 <tr><td class="t">09.00–09.50</td><td>Hur har det gått sedan sist? Fler exempel och ett live-bygge</td><td class="d">50 min</td></tr>
-<tr><td class="t">09.50–10.30</td><td>Bygg en första version</td><td class="d">40 min</td></tr>
+<tr><td class="t">09.50–10.30</td><td>Bygg en första version <a class="minicta" href="#bygg" data-go="bygg" data-target="guide">Öppna byggguiden</a></td><td class="d">40 min</td></tr>
 <tr class="paus"><td class="t">10.30–10.50</td><td>Fika</td><td class="d">20 min</td></tr>
 <tr><td class="t">10.50–11.50</td><td>Bygg vidare och testa</td><td class="d">60 min</td></tr>
 <tr><td class="t">11.50–12.15</td><td>Vi testar varandras AI-lösningar</td><td class="d">25 min</td></tr>
@@ -407,7 +411,7 @@ img.addEventListener('touchend',function(e){if(sx===null)return;var dx=e.changed
 <tr><td>Programansvarig</td><td>Programutveckling, trendspaning och kunskapsbank från tidigare evenemang</td></tr>
 </tbody></table></div>
 
-<h2><span class="badge nl"></span>Bygg din AI-lösning, steg för steg</h2>
+<h2 id="guide"><span class="badge nl"></span>Bygg din AI-lösning, steg för steg</h2>
 <p class="lede">Samma principer fungerar i alla tre verktygen: en <strong>instruktion</strong> som beskriver uppdraget, en <strong>kunskapsbank</strong> med ditt eget material och <strong>exempel</strong> på hur ett bra resultat ser ut. Stegen nedan visar hur du bygger en <strong>assistent</strong>. Vill du bygga ett <strong>flöde</strong> som hämtar från flera källor börjar du på samma sätt och kopplar sedan på dina källor. Välj ditt verktyg.</p>
 <div class="seg" role="group" aria-label="Välj verktyg" id="toolSeg">
 <button data-tool="claude" aria-pressed="true">Claude</button>
@@ -420,7 +424,7 @@ img.addEventListener('touchend',function(e){if(sx===null)return;var dx=e.changed
 <div class="step"><span class="no">02</span><div><p class="t">Skapa ett Project</p><p class="d">Klicka på "Projects" i vänstermenyn och sedan "Create project". Döp det efter din assistent, t ex "Ansökningsassistenten".</p></div></div>
 <div class="step"><span class="no">03</span><div><p class="t">Fyll kunskapsbanken</p><p class="d">Lägg till dina dokument under projektets kunskap (project knowledge): tidigare exempel, mallar, riktlinjer.</p></div></div>
 <div class="step"><span class="no">04</span><div><p class="t">Skriv instruktionerna</p><p class="d">Klicka på "Set project instructions" och klistra in din instruktion. Utgå från mallen nedan.</p></div></div>
-<div class="step"><span class="no">05</span><div><p class="t">Testa och förbättra</p><p class="d">Varje ny chatt i projektet har tillgång till instruktionen och dokumenten. Testa med ett enkelt fall, sedan ett svårare. Justera instruktionen när något blir fel.</p></div></div>
+<div class="step"><span class="no">05</span><div><p class="t">Testa och förbättra</p><p class="d">Varje ny chatt i projektet har tillgång till instruktionen och dokumenten. Testa med ett enkelt fall, sedan ett svårare. Justera instruktionen när något blir fel. <strong>Minimikrav:</strong> testa med ett vanligt fall och ett fall där en viktig uppgift saknas. Frågar AI efter det som saknas, eller fyller den i själv?</p></div></div>
 <p class="flodehead"><span>Bygger du ett flöde, som exempel B?</span> Fortsätt med steg 06–08.</p>
 <div class="step"><span class="no">06</span><div><p class="t">Koppla dina källor</p><p class="d">Gå till Inställningar och sedan Kopplingar (Connectors). Koppla t ex Microsoft 365 för Excel i OneDrive och Outlook, eller Google Drive och Gmail. Logga in med kontot där filerna finns.</p></div></div>
 <div class="step"><span class="no">07</span><div><p class="t">Testa en gång i chatten</p><p class="d">Starta en chatt, slå på kopplingarna via + under chattrutan och klistra in flödesprompten nedan. Justera tills resultatet blir rätt.</p></div></div>
@@ -432,7 +436,7 @@ img.addEventListener('touchend',function(e){if(sx===null)return;var dx=e.changed
 <div class="step"><span class="no">02</span><div><p class="t">Skapa ett projekt</p><p class="d">Klicka på "Projekt" i sidomenyn och skapa ett nytt. Ett projekt samlar chattar, filer och instruktioner för ditt eget arbete. Döp det efter din assistent, t ex "Ansökningsassistenten".</p></div></div>
 <div class="step"><span class="no">03</span><div><p class="t">Ladda upp underlag</p><p class="d">Lägg till dina dokument som filer i projektet.</p></div></div>
 <div class="step"><span class="no">04</span><div><p class="t">Skriv instruktionerna</p><p class="d">Klistra in din instruktion i projektets instruktioner. Utgå från mallen nedan.</p></div></div>
-<div class="step"><span class="no">05</span><div><p class="t">Testa och förbättra</p><p class="d">Börja med ett enkelt fall, sedan ett svårare. Justera instruktionen när något blir fel.</p></div></div>
+<div class="step"><span class="no">05</span><div><p class="t">Testa och förbättra</p><p class="d">Börja med ett enkelt fall, sedan ett svårare. Justera instruktionen när något blir fel. <strong>Minimikrav:</strong> testa med ett vanligt fall och ett fall där en viktig uppgift saknas. Frågar AI efter det som saknas, eller fyller den i själv?</p></div></div>
 <p class="flodehead"><span>Bygger du ett flöde, som exempel B?</span> Fortsätt med steg 06–08.</p>
 <div class="step"><span class="no">06</span><div><p class="t">Koppla dina källor</p><p class="d">Gå till Inställningar och sedan Appar. Koppla t ex Google Drive, Gmail eller SharePoint. Logga in med kontot där filerna finns.</p></div></div>
 <div class="step"><span class="no">07</span><div><p class="t">Testa en gång i chatten</p><p class="d">Starta en chatt i Work, välj dina appar och klistra in flödesprompten nedan. Justera tills resultatet blir rätt.</p></div></div>
@@ -444,7 +448,7 @@ img.addEventListener('touchend',function(e){if(sx===null)return;var dx=e.changed
 <div class="step"><span class="no">02</span><div><p class="t">Skapa en agent, eller öppna en ny chatt</p><p class="d">Har du Agent Builder kan du skapa en egen agent med instruktioner och kunskap. Annars startar du en ny konversation i Copilot-chatten.</p></div></div>
 <div class="step"><span class="no">03</span><div><p class="t">Ladda upp underlag</p><p class="d">Lägg till kunskap i agenten: ladda upp dokument, eller koppla filer och mappar direkt från SharePoint och OneDrive. Då använder agenten alltid den senaste versionen och du slipper ladda upp på nytt när något ändras. Vilka källor du kan välja beror på din licens.</p></div></div>
 <div class="step"><span class="no">04</span><div><p class="t">Skriv instruktionerna</p><p class="d">Klistra in din instruktion i agentens instruktionsfält, eller inled chatten med den. Utgå från mallen nedan.</p></div></div>
-<div class="step"><span class="no">05</span><div><p class="t">Testa och förbättra</p><p class="d">Börja med ett enkelt fall, sedan ett svårare. Justera instruktionen när något blir fel.</p></div></div>
+<div class="step"><span class="no">05</span><div><p class="t">Testa och förbättra</p><p class="d">Börja med ett enkelt fall, sedan ett svårare. Justera instruktionen när något blir fel. <strong>Minimikrav:</strong> testa med ett vanligt fall och ett fall där en viktig uppgift saknas. Frågar AI efter det som saknas, eller fyller den i själv?</p></div></div>
 <p class="flodehead"><span>Bygger du ett flöde, som exempel B?</span> Fortsätt med steg 06–08.</p>
 <div class="step"><span class="no">06</span><div><p class="t">Koppla dina källor</p><p class="d">Med ett jobbkonto når Copilot redan Excel-filer i OneDrive och SharePoint och din Outlook. Lägg filen som kunskap i agenten, eller hänvisa till den i prompten.</p></div></div>
 <div class="step"><span class="no">07</span><div><p class="t">Testa en gång i chatten</p><p class="d">Klistra in flödesprompten nedan i Copilot Chat eller i din agent. Justera tills resultatet blir rätt.</p></div></div>
@@ -801,7 +805,7 @@ f.addEventListener('load',function(){fit();setTimeout(fit,300)});window.addEvent
   var tabs=[].slice.call(document.querySelectorAll('.tabs [role=tab]'));
   var panels={};tabs.forEach(function(b){panels[b.dataset.tab]=document.getElementById('sec-'+b.dataset.tab)});
   function show(id,push){
-    if(!panels[id])id='forbered';
+    if(!panels[id])id='mellan';
     tabs.forEach(function(b){var on=b.dataset.tab===id;b.setAttribute('aria-selected',on);panels[b.dataset.tab].hidden=!on});
     if(push){try{history.replaceState(null,'','#'+id)}catch(e){}}
     setTimeout(function(){try{window.dispatchEvent(new Event('resize'))}catch(e){}},50);
